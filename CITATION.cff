@@ -4,8 +4,9 @@ title: "CellCleanroom: genealogy-aware evaluation for single-cell foundation-mod
 type: software
 version: 0.1.0
 date-released: 2026-07-30
+doi: "10.5281/zenodo.21713927"
 repository-code: "https://github.com/chihao7511-cmd/CellCleanroom"
-url: "https://github.com/chihao7511-cmd/CellCleanroom"
+url: "https://doi.org/10.5281/zenodo.21713927"
 license: Apache-2.0
 authors:
   - family-names: Chi
@@ -23,4 +24,3 @@ keywords:
   - data provenance
   - benchmark leakage
   - grouped validation
-

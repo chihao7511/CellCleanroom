@@ -2,6 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Release](https://img.shields.io/badge/release-v0.1.0-2f6f6d.svg)](https://github.com/chihao7511-cmd/CellCleanroom/releases/tag/v0.1.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21713927.svg)](https://doi.org/10.5281/zenodo.21713927)
 
 CellCleanroom is a genealogy-aware evaluation framework for public single-cell
 foundation-model benchmarks. It separates three questions that are often
@@ -91,11 +92,11 @@ source datasets and the original scGPT, Geneformer and UCE artifacts. See
 ## Citation
 
 Citation metadata are provided in [`CITATION.cff`](CITATION.cff). The archived
-release DOI will be added after the v0.1.0 Zenodo record is published.
+v0.1.0 release is available at
+[https://doi.org/10.5281/zenodo.21713927](https://doi.org/10.5281/zenodo.21713927).
 
 ## License
 
 CellCleanroom code is released under the
 [Apache License 2.0](LICENSE). Third-party datasets, model code and checkpoints
 remain subject to their original terms and are not relicensed here.
-
