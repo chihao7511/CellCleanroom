@@ -1,0 +1,5 @@
+record_id,source,dataset_name,label_field,task_type,best_risk,best_score,best_corpus,best_matched_fields,exact_calls,likely_calls,possible_calls,unknown_calls,clean_calls
+external_tabula_skin_demo,ExternalRegistryDemo,Tabula Sapiens skin cell-type benchmark,cell_type,cell_type_annotation,exact,1.0,corpus_scgpt_tabula_sapiens_component,doi,1,0,0,5,0
+external_cross_tissue_immune_demo,ExternalRegistryDemo,Cross-tissue immune B-cell subtype benchmark,Manually_curated_celltype,cell_subtype_annotation,exact,1.0,corpus_scgpt_cross_tissue_immune_component,doi,1,0,0,5,0
+external_pancreas_geneformer_demo,ExternalRegistryDemo,Human pancreas Geneformer overlap benchmark,cell_type,cell_type_annotation,exact,1.0,corpus_geneformer_pancreas_overlap,geo_accession,1,0,0,5,0
+external_sparse_unknown_demo,ExternalRegistryDemo,Sparse-brain benchmark,cell_type,cell_type_annotation,unknown,0.231,corpus_scgpt_cellxgene_may2023,organism,0,0,0,6,0

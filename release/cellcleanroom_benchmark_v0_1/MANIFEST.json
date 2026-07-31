@@ -1,0 +1,247 @@
+{
+  "project": "CellCleanroom",
+  "version": "0.1.0",
+  "date": "2026-07-30",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 773,
+      "sha256": "81479b7451f0e3e542314a2395fb8f7d4ac9923ce1699fd89419140deb3f0ea7"
+    },
+    {
+      "path": "TASK_CARDS.md",
+      "bytes": 5442,
+      "sha256": "9ec111e91900fdf54e181e4e3df08f9960b79ca7e43d63b7989f0689a1622626"
+    },
+    {
+      "path": "data/cellcleanroom_benchmark_tasks.csv",
+      "bytes": 10131,
+      "sha256": "de64ab233e7c70b8117261f9cb6f7354c774f0964fffcfc964aa2f5163667348"
+    },
+    {
+      "path": "data/cellcleanroom_benchmark_tasks.json",
+      "bytes": 15721,
+      "sha256": "bade74333a2c628178abb79480570f36422b1064ea1ddca0da9cd8e945bbde8e"
+    },
+    {
+      "path": "data/cellcleanroom_release_manifest.json",
+      "bytes": 16441,
+      "sha256": "005e0c462a677b43c268292cdcc2f264adb277bef0c49acdba52c6ed1a200b50"
+    },
+    {
+      "path": "data/external_adapter_demo_candidates.csv",
+      "bytes": 940,
+      "sha256": "9027c426db893370df79dc978f2bbabb818d09abf04ea3c81c8ee303cb9523da"
+    },
+    {
+      "path": "data/external_adapter_demo_risk_calls.csv",
+      "bytes": 4579,
+      "sha256": "5765d934e981037d831bcbad8aa6d61aa64ae292eceb1cb785d501b01016d906"
+    },
+    {
+      "path": "data/external_adapter_demo_summary.json",
+      "bytes": 518,
+      "sha256": "b8a5756cb271883a51f058e854356737bd6e226c47161ae16775fc45aa0ddd52"
+    },
+    {
+      "path": "data/final_integrated_probe_adjusted_contrasts.csv",
+      "bytes": 1345,
+      "sha256": "40d554e4c22744280e0993befbdd962e26c26f4d25d7647a7c50783c08560434"
+    },
+    {
+      "path": "data/final_integrated_probe_adjusted_deltas.csv",
+      "bytes": 5577,
+      "sha256": "9a7c1d69297de5d2586df05afc500ba23d6d993cd297f666c11217d3d130f982"
+    },
+    {
+      "path": "data/final_integrated_probe_summary.csv",
+      "bytes": 7481,
+      "sha256": "71374485b07e6f16eaea199142a451804e613e8b9c913a552d0595835bd6a348"
+    },
+    {
+      "path": "data/final_integrated_probe_uncertainty.csv",
+      "bytes": 6549,
+      "sha256": "00b822e6f7fa49969ff656897269fcf573eb42777c94580b2f9e58dffd6f54b3"
+    },
+    {
+      "path": "data/phase2_candidate_gate_summary.csv",
+      "bytes": 4914,
+      "sha256": "c7d6a7fdb35d02fd873dbdb51b81a45d3965fa406eaea0bc02368b8d3f02c270"
+    },
+    {
+      "path": "data/phase2_candidate_gate_summary.json",
+      "bytes": 10016,
+      "sha256": "1c4e6d9408a7ad2abdbe42876f0f4977a423b78c7504fc7c4ff32650644d1fb3"
+    },
+    {
+      "path": "data/study_clean_split.csv",
+      "bytes": 21595,
+      "sha256": "79c4397ada50187ad774741f3efeaccaf76f8483470f654182e682b2b8731a94"
+    },
+    {
+      "path": "data/submission_readiness_dashboard.json",
+      "bytes": 3091,
+      "sha256": "ee48b298f06f00ee26bbfaf42716bffa74b0917463d83dc2dde3be0c9cc75582"
+    },
+    {
+      "path": "data/target_vs_corpus_calls.csv",
+      "bytes": 65692,
+      "sha256": "c61f947980db89e46c67469726a0caf7198994e9d5141b5ad95ca96bad7352ca"
+    },
+    {
+      "path": "data/task_split_manifest_index.csv",
+      "bytes": 1840,
+      "sha256": "16f8664997956d95616ab6acc59738699fda244fa56ee59c2068d5f0854babcf"
+    },
+    {
+      "path": "data/task_split_manifest_index.json",
+      "bytes": 17541,
+      "sha256": "70006c3081b5bd57af46fc6ee22027d4315d877ae1e68f0e97adf9ca437e081e"
+    },
+    {
+      "path": "split_manifests/exact_b_cell_manual/cell_split_manifest.csv",
+      "bytes": 647483,
+      "sha256": "4d8a6cc4d7b089f57599e3e7e4cc8e16742f9ccb181843943ffdd0488c366adb"
+    },
+    {
+      "path": "split_manifests/exact_b_cell_manual/split_manifest_summary.json",
+      "bytes": 1719,
+      "sha256": "0c3b2f0e6b287e50b9970d45e7b2324ae28abc54e973b0fe514421ab696606d4"
+    },
+    {
+      "path": "split_manifests/exact_gse84133_pancreas_donor_buffer/cell_split_manifest.csv",
+      "bytes": 889017,
+      "sha256": "b1f436464eb03cf43106aa06084080a474867a8865a791b3afe56a8455def659"
+    },
+    {
+      "path": "split_manifests/exact_gse84133_pancreas_donor_buffer/split_manifest_summary.json",
+      "bytes": 1358,
+      "sha256": "4c5abaa99e33609e9d7d553ccc393cb3dc68641dc9cd9d1d9ea5645dda54967c"
+    },
+    {
+      "path": "split_manifests/exact_myeloid_manual/cell_split_manifest.csv",
+      "bytes": 695109,
+      "sha256": "971499083a0b257a5fa33adb6fd27b6a1870546efa6feb92f1c0729744f7d3e6"
+    },
+    {
+      "path": "split_manifests/exact_myeloid_manual/split_manifest_summary.json",
+      "bytes": 1754,
+      "sha256": "728fd6f5bc8d4d7cd993d8aab66a967e2d3c08ad7ff5b04f56e5a112c47420cf"
+    },
+    {
+      "path": "split_manifests/exact_t_innate_manual/cell_split_manifest.csv",
+      "bytes": 700709,
+      "sha256": "23dc8df1c7f02a1f4ad64f23c664656175e2699deed6cff033add685f9b90e8d"
+    },
+    {
+      "path": "split_manifests/exact_t_innate_manual/split_manifest_summary.json",
+      "bytes": 1938,
+      "sha256": "3ad18c7cc693b726d71db5cbfb1b27f372e394b7e59e0cf8c7060536689b091b"
+    },
+    {
+      "path": "split_manifests/exact_tabula_sapiens_endothelium_warning/cell_split_manifest.csv",
+      "bytes": 1035817,
+      "sha256": "d5a46f57f4022aee6783b2e0c5bc02bdca679ffc3afb10562349b45cab877202"
+    },
+    {
+      "path": "split_manifests/exact_tabula_sapiens_endothelium_warning/split_manifest_summary.json",
+      "bytes": 3552,
+      "sha256": "11df7745db1b6ac2773e9b446dc07006683f36a04d535625293391f570ff11c9"
+    },
+    {
+      "path": "split_manifests/exact_tabula_sapiens_skin_celltype/cell_split_manifest.csv",
+      "bytes": 508025,
+      "sha256": "fbfa94de7c0c6ead92e84596d60d8dd8125b08af1c8c9d5666b34e6c9dfacc5c"
+    },
+    {
+      "path": "split_manifests/exact_tabula_sapiens_skin_celltype/split_manifest_summary.json",
+      "bytes": 1777,
+      "sha256": "2ec14923e57d0db3f9928ffc62d73cf7a7fa672152787992c9dc294c8a3053f0"
+    },
+    {
+      "path": "split_manifests/lowrisk_plasma_b_gi_secondary_control/cell_split_manifest.csv",
+      "bytes": 1070322,
+      "sha256": "653c83e33cdff5266203d35dc7db90e1b5402763b372853f30146e959d75c494"
+    },
+    {
+      "path": "split_manifests/lowrisk_plasma_b_gi_secondary_control/split_manifest_summary.json",
+      "bytes": 1994,
+      "sha256": "b72ecb3aa6c016069e20a257d0a14cc835a646b93a9656dfb6277a52258185e8"
+    },
+    {
+      "path": "split_manifests/lowrisk_skin_epithelial_celltype/cell_split_manifest.csv",
+      "bytes": 657574,
+      "sha256": "e711c4ed565108fa7c9af3a9f756d781a69fb68808f86b772aa04820d1024cb3"
+    },
+    {
+      "path": "split_manifests/lowrisk_skin_epithelial_celltype/split_manifest_summary.json",
+      "bytes": 2186,
+      "sha256": "3fa7613b7a31db772dd6a10442c5cbfb7595b6e4a27be8fb341736b8f2fd37ec"
+    },
+    {
+      "path": "supplementary_tables/README.md",
+      "bytes": 941,
+      "sha256": "aa54b1eed3646a89610cfbe0132423939ebfc2478877e65562c19cbdb05bcaf1"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_10_external_adapter_risk_calls.csv",
+      "bytes": 4579,
+      "sha256": "5765d934e981037d831bcbad8aa6d61aa64ae292eceb1cb785d501b01016d906"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_1_target_vs_corpus_calls.csv",
+      "bytes": 65692,
+      "sha256": "c61f947980db89e46c67469726a0caf7198994e9d5141b5ad95ca96bad7352ca"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_2_study_clean_split.csv",
+      "bytes": 21595,
+      "sha256": "79c4397ada50187ad774741f3efeaccaf76f8483470f654182e682b2b8731a94"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_3_benchmark_tasks.csv",
+      "bytes": 10131,
+      "sha256": "de64ab233e7c70b8117261f9cb6f7354c774f0964fffcfc964aa2f5163667348"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_4_task_split_manifest_index.csv",
+      "bytes": 1840,
+      "sha256": "16f8664997956d95616ab6acc59738699fda244fa56ee59c2068d5f0854babcf"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_5_integrated_probe_summary.csv",
+      "bytes": 7481,
+      "sha256": "71374485b07e6f16eaea199142a451804e613e8b9c913a552d0595835bd6a348"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_6_bootstrap_uncertainty.csv",
+      "bytes": 6549,
+      "sha256": "00b822e6f7fa49969ff656897269fcf573eb42777c94580b2f9e58dffd6f54b3"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_7_label_prior_adjusted_deltas.csv",
+      "bytes": 5577,
+      "sha256": "9a7c1d69297de5d2586df05afc500ba23d6d993cd297f666c11217d3d130f982"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_8_phase2_candidate_gates.csv",
+      "bytes": 4914,
+      "sha256": "c7d6a7fdb35d02fd873dbdb51b81a45d3965fa406eaea0bc02368b8d3f02c270"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_9_external_adapter_candidates.csv",
+      "bytes": 940,
+      "sha256": "9027c426db893370df79dc978f2bbabb818d09abf04ea3c81c8ee303cb9523da"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_index.csv",
+      "bytes": 2868,
+      "sha256": "ed7e88dac11f0300bfbc114d52a81ee9911b9ae963b4b29cbbe9d8488793add3"
+    },
+    {
+      "path": "supplementary_tables/supplementary_table_index.json",
+      "bytes": 4222,
+      "sha256": "afc7334c4a2dcc1c7b845a56c73aaa697f8d4ad9be179fe81dc6230bb6fe3fbf"
+    }
+  ]
+}

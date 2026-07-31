@@ -1,0 +1,53 @@
+{
+  "donor_counts": {
+    "human1": 1937,
+    "human2": 1724,
+    "human3": 3605,
+    "human4": 1303
+  },
+  "h5ad": "outputs/gse84133_pilot/gse84133_human_pancreas.h5ad",
+  "label_counts": {
+    "acinar": 958,
+    "activated_stellate": 284,
+    "alpha": 2326,
+    "beta": 2525,
+    "delta": 601,
+    "ductal": 1077,
+    "endothelial": 252,
+    "epsilon": 18,
+    "gamma": 255,
+    "macrophage": 55,
+    "mast": 25,
+    "quiescent_stellate": 173,
+    "schwann": 13,
+    "t_cell": 7
+  },
+  "label_field": "cell_type",
+  "manifest_csv": "outputs/cellcleanroom_task_splits/exact_gse84133_pancreas_donor_buffer/cell_split_manifest.csv",
+  "n_cells_in_manifest": 8569,
+  "random_repeats": 10,
+  "random_test_counts": {
+    "random_0": 1726,
+    "random_1": 1654,
+    "random_2": 1697,
+    "random_3": 1741,
+    "random_4": 1658,
+    "random_5": 1688,
+    "random_6": 1721,
+    "random_7": 1705,
+    "random_8": 1759,
+    "random_9": 1713
+  },
+  "split_design": {
+    "donor_heldout": "each donor_id value defines one heldout test group",
+    "random_cell": "deterministic 80/20 cell-level splits by row index and repeat seed",
+    "tissue_heldout": "each tissue value defines one heldout test group"
+  },
+  "task_id": "exact_gse84133_pancreas_donor_buffer",
+  "tissue_counts": {
+    "human1": 1937,
+    "human2": 1724,
+    "human3": 3605,
+    "human4": 1303
+  }
+}

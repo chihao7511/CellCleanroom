@@ -1,0 +1,111 @@
+record_id,split,isolation_level,doi,bioproject,cellxgene_dataset_id,hca_project_id,geo_accession,sra_accession,source,title
+cellxgene:9f222629-9e39-47d0-b83f-e08d610c7479,train,study,10.1038/s41591-023-02327-2,,9f222629-9e39-47d0-b83f-e08d610c7479,,,,CELLxGENE Discover,The integrated Human Lung Cell Atlas
+cellxgene:066943a2-fdac-4b29-b348-40cede398e4e,train,study,10.1038/s41591-023-02327-2,,066943a2-fdac-4b29-b348-40cede398e4e,,,,CELLxGENE Discover,The integrated Human Lung Cell Atlas
+cellxgene:fe52003e-1460-4a65-a213-2bb1a508332f,train,study,10.1126/science.abl5197,,fe52003e-1460-4a65-a213-2bb1a508332f,,,,CELLxGENE Discover,Cross-tissue immune cell analysis reveals tissue-specific features in humans
+cellxgene:ae29ebd0-1973-40a4-a6af-d15a5f77a80f,train,study,10.1126/science.abl5197,,ae29ebd0-1973-40a4-a6af-d15a5f77a80f,,,,CELLxGENE Discover,Cross-tissue immune cell analysis reveals tissue-specific features in humans
+cellxgene:71be997d-ff75-41b9-8a9f-1288c865f921,train,study,10.1126/science.abl5197,,71be997d-ff75-41b9-8a9f-1288c865f921,,,,CELLxGENE Discover,Cross-tissue immune cell analysis reveals tissue-specific features in humans
+cellxgene:1b9d8702-5af8-4142-85ed-020eb06ec4f6,train,study,10.1126/science.abl5197,,1b9d8702-5af8-4142-85ed-020eb06ec4f6,,,,CELLxGENE Discover,Cross-tissue immune cell analysis reveals tissue-specific features in humans
+cellxgene:f95d8919-1f2a-405f-8776-bfecc0ab0f3f,train,study,10.1016/j.cell.2023.11.026,,f95d8919-1f2a-405f-8776-bfecc0ab0f3f,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:ec062e17-ed4b-41a5-b13a-4712b6de5543,train,study,10.1016/j.cell.2023.11.026,,ec062e17-ed4b-41a5-b13a-4712b6de5543,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:d86edd6a-4b5d-437a-ad80-1fd976a5e23a,train,study,10.1016/j.cell.2023.11.026,,d86edd6a-4b5d-437a-ad80-1fd976a5e23a,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:cbec7853-d996-4493-bbf8-5d82857a4e51,train,study,10.1016/j.cell.2023.11.026,,cbec7853-d996-4493-bbf8-5d82857a4e51,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:a20e2f2a-e171-450a-8ddc-8935c2977ad6,train,study,10.1016/j.cell.2023.11.026,,a20e2f2a-e171-450a-8ddc-8935c2977ad6,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:74014ef8-d2d0-4cbc-8ba2-037f30753ffd,train,study,10.1016/j.cell.2023.11.026,,74014ef8-d2d0-4cbc-8ba2-037f30753ffd,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:72f4798d-ba94-48ec-be01-9bb8a1f11f56,train,study,10.1016/j.cell.2023.11.026,,72f4798d-ba94-48ec-be01-9bb8a1f11f56,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:493a8b60-d676-44d1-b022-d14c1ad0b36c,train,study,10.1016/j.cell.2023.11.026,,493a8b60-d676-44d1-b022-d14c1ad0b36c,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:364bd0c7-f7fd-48ed-99c1-ae26872b1042,train,study,10.1016/j.cell.2023.11.026,,364bd0c7-f7fd-48ed-99c1-ae26872b1042,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:31f657dc-1875-4c4b-a5ca-ce63b3ef3a82,train,study,10.1016/j.cell.2023.11.026,,31f657dc-1875-4c4b-a5ca-ce63b3ef3a82,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:1d89d081-f43d-401a-be76-bd6ef9259f4e,train,study,10.1016/j.cell.2023.11.026,,1d89d081-f43d-401a-be76-bd6ef9259f4e,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:15d374d6-0dfd-4d8e-ade7-81f73dc921ee,train,study,10.1016/j.cell.2023.11.026,,15d374d6-0dfd-4d8e-ade7-81f73dc921ee,,,,CELLxGENE Discover,Automatic cell-type harmonization and integration across Human Cell Atlas datasets
+cellxgene:ff45e623-7f5f-46e3-b47d-56be0341f66b,train,study,10.1126/science.abl4896,,ff45e623-7f5f-46e3-b47d-56be0341f66b,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:f01bdd17-4902-40f5-86e3-240d66dd2587,train,study,10.1126/science.abl4896,,f01bdd17-4902-40f5-86e3-240d66dd2587,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:ec6ef004-5f30-4a40-b282-980cca20a561,train,study,10.1126/science.abl4896,,ec6ef004-5f30-4a40-b282-980cca20a561,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:e6a11140-2545-46bc-929e-da243eed2cae,train,study,10.1126/science.abl4896,,e6a11140-2545-46bc-929e-da243eed2cae,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:e5c63d94-593c-4338-a489-e1048599e751,train,study,10.1126/science.abl4896,,e5c63d94-593c-4338-a489-e1048599e751,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:d8732da6-8d1d-42d9-b625-f2416c30054b,train,study,10.1126/science.abl4896,,d8732da6-8d1d-42d9-b625-f2416c30054b,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:d77ec7d6-ef2e-49d6-9e79-05b7f8881484,train,study,10.1126/science.abl4896,,d77ec7d6-ef2e-49d6-9e79-05b7f8881484,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:d45aca3a-ddb8-4185-a462-eff1e0c7af2e,train,study,10.1126/science.abl4896,,d45aca3a-ddb8-4185-a462-eff1e0c7af2e,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:cee11228-9f0b-4e57-afe2-cfe15ee56312,train,study,10.1126/science.abl4896,,cee11228-9f0b-4e57-afe2-cfe15ee56312,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:c5d88abe-f23a-45fa-a534-788985e93dad,train,study,10.1126/science.abl4896,,c5d88abe-f23a-45fa-a534-788985e93dad,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:bb78adbb-1428-4468-bad0-63602bb974e9,train,study,10.1126/science.abl4896,,bb78adbb-1428-4468-bad0-63602bb974e9,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:b806712d-18b0-454c-a0fe-9909159e07c7,train,study,10.1126/science.abl4896,,b806712d-18b0-454c-a0fe-9909159e07c7,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:a68b64d8-aee3-4947-81b7-36b8fe5a44d2,train,study,10.1126/science.abl4896,,a68b64d8-aee3-4947-81b7-36b8fe5a44d2,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:a357414d-2042-4eb5-95f0-c58604a18bdd,train,study,10.1126/science.abl4896,,a357414d-2042-4eb5-95f0-c58604a18bdd,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:a2d4d33e-4c62-4361-b80a-9be53d2e50e8,train,study,10.1126/science.abl4896,,a2d4d33e-4c62-4361-b80a-9be53d2e50e8,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:a0754256-f44b-4c4a-962c-a552e47d3fdc,train,study,10.1126/science.abl4896,,a0754256-f44b-4c4a-962c-a552e47d3fdc,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:9ba03780-4b13-44bc-a7d3-ce532ea0a856,train,study,10.1126/science.abl4896,,9ba03780-4b13-44bc-a7d3-ce532ea0a856,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:983d5ec9-40e8-4512-9e65-a572a9c486cb,train,study,10.1126/science.abl4896,,983d5ec9-40e8-4512-9e65-a572a9c486cb,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:97a17473-e2b1-4f31-a544-44a60773e2dd,train,study,10.1126/science.abl4896,,97a17473-e2b1-4f31-a544-44a60773e2dd,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:7357cee7-9f7f-4ab0-8cec-90de8f047e38,train,study,10.1126/science.abl4896,,7357cee7-9f7f-4ab0-8cec-90de8f047e38,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:6ec405bb-4727-4c6d-ab4e-01fe489af7ea,train,study,10.1126/science.abl4896,,6ec405bb-4727-4c6d-ab4e-01fe489af7ea,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:6e4acdae-59ef-452b-a6d4-260cba368586,train,study,10.1126/science.abl4896,,6e4acdae-59ef-452b-a6d4-260cba368586,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:6d41668c-168c-4500-b06a-4674ccf3e19d,train,study,10.1126/science.abl4896,,6d41668c-168c-4500-b06a-4674ccf3e19d,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:5e5e7a2f-8f1c-42ac-90dc-b4f80f38e84c,train,study,10.1126/science.abl4896,,5e5e7a2f-8f1c-42ac-90dc-b4f80f38e84c,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:5a11f879-d1ef-458a-910c-9b0bdfca5ebf,train,study,10.1126/science.abl4896,,5a11f879-d1ef-458a-910c-9b0bdfca5ebf,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:55cf0ea3-9d2b-4294-871e-bb4b49a79fc7,train,study,10.1126/science.abl4896,,55cf0ea3-9d2b-4294-871e-bb4b49a79fc7,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:53d208b0-2cfd-4366-9866-c3c6114081bc,train,study,10.1126/science.abl4896,,53d208b0-2cfd-4366-9866-c3c6114081bc,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:4f1555bc-4664-46c3-a606-78d34dd10d92,train,study,10.1126/science.abl4896,,4f1555bc-4664-46c3-a606-78d34dd10d92,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:2ba40233-8576-4dec-a5f1-2adfa115e2dc,train,study,10.1126/science.abl4896,,2ba40233-8576-4dec-a5f1-2adfa115e2dc,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:2423ce2c-3149-4cca-a2ff-cf682ea29b5f,train,study,10.1126/science.abl4896,,2423ce2c-3149-4cca-a2ff-cf682ea29b5f,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:1c9eb291-6d31-47e1-96b2-129b5e1ae64f,train,study,10.1126/science.abl4896,,1c9eb291-6d31-47e1-96b2-129b5e1ae64f,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:18eb630b-a754-4111-8cd4-c24ec80aa5ec,train,study,10.1126/science.abl4896,,18eb630b-a754-4111-8cd4-c24ec80aa5ec,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:0d2ee4ac-05ee-40b2-afb6-ebb584caa867,train,study,10.1126/science.abl4896,,0d2ee4ac-05ee-40b2-afb6-ebb584caa867,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:0ced5e76-6040-47ff-8a72-93847965afc0,train,study,10.1126/science.abl4896,,0ced5e76-6040-47ff-8a72-93847965afc0,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:0041b9c3-6a49-4bf7-8514-9bc7190067a7,train,study,10.1126/science.abl4896,,0041b9c3-6a49-4bf7-8514-9bc7190067a7,,,,CELLxGENE Discover,Tabula Sapiens
+cellxgene:b07e5164-baf6-43d2-bdba-5a249d0da879,train,study,10.1016/j.cels.2016.09.002,,b07e5164-baf6-43d2-bdba-5a249d0da879,,,,CELLxGENE Discover,Muraro Pancreas
+hca:74b6d569-3b11-42ef-b6b1-a0454522b4a0,test,study,10.1038/ncomms14049,,,74b6d569-3b11-42ef-b6b1-a0454522b4a0,,,HCA Data Portal,1.3 Million Brain Cells from E18 Mice
+hca:53c53cd4-8127-4e12-bc7f-8fe1610a715c,train,study,10.1016/j.celrep.2018.11.086,,,53c53cd4-8127-4e12-bc7f-8fe1610a715c,,,HCA Data Portal,A Cellular Anatomy of the Normal Adult Human Prostate and Prostatic Urethra
+hca:7027adc6-c9c9-46f3-84ee-9badc3a4f53b,train,study,10.1242/dev.180398,,,7027adc6-c9c9-46f3-84ee-9badc3a4f53b,,,HCA Data Portal,A Cellular Atlas of Pitx2-Dependent Cardiac Development.
+hca:94e4ee09-9b4b-410a-84dc-a751ad36d0df,train,study,10.1038/s41586-019-1373-2,,,94e4ee09-9b4b-410a-84dc-a751ad36d0df,,,HCA Data Portal,A Human Liver Cell Atlas reveals Heterogeneity and Epithelial Progenitors
+hca:c5b475f2-76b3-4a8e-8465-f3b69828fec3,train,study,10.3389/fimmu.2021.645988,,,c5b475f2-76b3-4a8e-8465-f3b69828fec3,,,HCA Data Portal,A Partial Picture of the Single-Cell Transcriptomics of Human IgA Nephropathy
+hca:60ea42e1-af49-42f5-8164-d641fdb696bc,train,study,10.21203/rs.3.pex-953/v2,,,60ea42e1-af49-42f5-8164-d641fdb696bc,,,HCA Data Portal,A Protocol for Revealing Oral Neutrophil Heterogeneity by Single-Cell Immune Profiling in Human Saliva
+hca:febdaddd-ad3c-4f4a-820f-ade15c48545a,test,study,,,,febdaddd-ad3c-4f4a-820f-ade15c48545a,,,HCA Data Portal,A Single-Cell Atlas Of Human Pediatric Liver Reveals Age-Related Hepatic Gene Signatures
+hca:ef1e3497-515e-4bbe-8d4c-10161854b699,train,study,10.1164/rccm.201911-2199oc,,,ef1e3497-515e-4bbe-8d4c-10161854b699,,,HCA Data Portal,A Single-Cell Atlas of the Human Healthy Airways
+hca:9ac53858-606a-4b89-af49-804ccedaa660,test,study,10.3389/fcell.2022.835445,,,9ac53858-606a-4b89-af49-804ccedaa660,,,HCA Data Portal,A Single-Cell Characterization of Human Post-implantation Embryos Cultured In Vitro Delineates Morphogenesis in Primary Syncytialization
+hca:258c5e15-d125-4f2d-8b4c-e3122548ec9b,train,study,10.1016/j.stem.2022.09.010,,,258c5e15-d125-4f2d-8b4c-e3122548ec9b,,,HCA Data Portal,A Single-Cell Transcriptome Atlas of Glia Diversity in the Human Hippocampus across the Lifespan and in Alzheimer’s Disease
+hca:894ae6ac-5b48-41a8-a72f-315a9b60a62e,train,study,10.1016/j.cels.2016.09.002,,,894ae6ac-5b48-41a8-a72f-315a9b60a62e,,,HCA Data Portal,A Single-Cell Transcriptome Atlas of the Human Pancreas.
+hca:923d3231-7295-4184-b3f6-c3082766a8c7,train,study,10.1016/j.devcel.2020.11.002,,,923d3231-7295-4184-b3f6-c3082766a8c7,,,HCA Data Portal,A Single-Cell Transcriptomic Atlas of Human Skin Aging.
+hca:f86f1ab4-1fbb-4510-ae35-3ffd752d4dfc,test,study,10.1016/j.cels.2016.08.011,,,f86f1ab4-1fbb-4510-ae35-3ffd752d4dfc,,,HCA Data Portal,A Single-Cell Transcriptomic Map of the Human and Mouse Pancreas Reveals Inter- and Intra-cell Population Structure
+hca:c7a342eb-777e-4479-95ce-468f5bbcd893,train,study,,,,c7a342eb-777e-4479-95ce-468f5bbcd893,,,HCA Data Portal,A Single-Nucleus Atlas of Human Prenatal Inner Ear Development
+hca:602628d7-c038-48a8-aa97-ffbb2cb44c9d,train,study,10.1038/s41413-021-00163-z,,,602628d7-c038-48a8-aa97-ffbb2cb44c9d,,,HCA Data Portal,A Single-cell Transcriptomic Atlas of Human Intervertebral Disc
+hca:8c4e43fb-f7f3-4446-8367-a3fe9e0b8fd7,train,study,10.1164/rccm.202207-1384OC,,,8c4e43fb-f7f3-4446-8367-a3fe9e0b8fd7,,,HCA Data Portal,A Unique Cellular Organization of Human Distal Airways and Its Disarray in Chronic Obstructive Pulmonary Disease
+hca:cdabcf0b-7602-4abf-9afb-3b410e545703,train,study,10.1016/j.cell.2022.01.012,,,cdabcf0b-7602-4abf-9afb-3b410e545703,,,HCA Data Portal,A blood atlas of COVID-19 defines hallmarks of disease severity and specificity
+hca:2245bca0-6563-4e88-ab26-f2b8f60383a7,train,study,10.1101/2024.09.10.612293,,,2245bca0-6563-4e88-ab26-f2b8f60383a7,,,HCA Data Portal,A cell and transcriptome atlas of human arterial vasculature
+hca:c1810dbc-16d2-45c3-b45e-3e675f88d87b,train,study,10.1126/science.aay3224,,,c1810dbc-16d2-45c3-b45e-3e675f88d87b,,,HCA Data Portal,A cell atlas of human thymic development defines T cell repertoire formation
+hca:c0518445-3b3b-49c6-b8fc-c41daa4eacba,train,study,10.1038/s41591-019-0468-5,,,c0518445-3b3b-49c6-b8fc-c41daa4eacba,,,HCA Data Portal,A cellular census of human lungs identifies novel cell states in health and in asthma
+hca:5116c081-8be7-49c5-8ce0-73b887328aa9,test,study,10.1038/s41467-019-10291-0,,,5116c081-8be7-49c5-8ce0-73b887328aa9,,,HCA Data Portal,A comprehensive single cell transcriptional landscape of human hematopoietic progenitors
+hca:9b876d31-0739-4e96-9846-f76e6a427279,test,study,10.1016/j.devcel.2022.05.003,,,9b876d31-0739-4e96-9846-f76e6a427279,,,HCA Data Portal,A human breast atlas integrating single-cell proteomics and transcriptomics
+hca:a9301beb-e9fa-42fe-b75c-84e8a460c733,train,study,10.1126/science.aba7721,,,a9301beb-e9fa-42fe-b75c-84e8a460c733,,,HCA Data Portal,A human cell atlas of fetal gene expression.
+hca:902dc043-7091-445c-9442-d72e163b9879,test,study,10.1038/s44161-022-00019-7,,,902dc043-7091-445c-9442-d72e163b9879,,,HCA Data Portal,A human cell atlas of the pressure-induced hypertrophic heart
+hca:b176d756-62d8-4933-83a4-8b026380262f,train,study,10.1038/s41586-023-06806-x,,,b176d756-62d8-4933-83a4-8b026380262f,,,HCA Data Portal,A human embryonic limb cell atlas resolved in space and time
+hca:2fe3c60b-ac1a-4c61-9b59-f6556c0fce63,train,study,10.1101/2022.01.11.474933,,,2fe3c60b-ac1a-4c61-9b59-f6556c0fce63,,,HCA Data Portal,A human fetal lung cell atlas uncovers proximal-distal gradients of differentiation and key regulators of epithelial fates
+hca:84d1697f-d4af-42c2-9a50-37fb5842c586,train,study,10.1016/j.cmet.2024.04.017,,,84d1697f-d4af-42c2-9a50-37fb5842c586,,,HCA Data Portal,A human omentum-specific mesothelial-like stromal population inhibits adipogenesis through IGFBP2 secretion
+hca:996120f9-e84f-409f-a01e-732ab58ca8b9,train,study,10.1038/s41467-020-17876-0,,,996120f9-e84f-409f-a01e-732ab58ca8b9,,,HCA Data Portal,A human single cell atlas of the substantia nigra reveals novel cell specific pathways associated with the genetic risk of Parkinson’s disease and neuropsychiatric disorders.
+hca:6936da41-3692-46bb-bca1-cd0f507991e9,train,study,10.1038/s41586-020-2922-4,,,6936da41-3692-46bb-bca1-cd0f507991e9,,,HCA Data Portal,A molecular cell atlas of the human lung from single-cell RNA sequencing
+hca:d7845650-f6b1-4b1c-b2fe-c0795416ba7b,train,study,10.1038/s41586-021-03569-1,,,d7845650-f6b1-4b1c-b2fe-c0795416ba7b,,,HCA Data Portal,A molecular single-cell lung atlas of lethal COVID-19
+hca:9746f4e0-d3b2-4543-89b3-10288162851b,train,study,10.1016/j.molcel.2021.10.013,,,9746f4e0-d3b2-4543-89b3-10288162851b,,,HCA Data Portal,A multi-omic single-cell landscape of human gynecologic malignancies
+hca:9c20a245-f2c0-43ae-82c9-2232ec6b594f,test,study,10.1016/j.xgen.2023.100298,,,9c20a245-f2c0-43ae-82c9-2232ec6b594f,,,HCA Data Portal,A multi-omics atlas of the human retina at single-cell resolution
+hca:984ce0a2-682d-47a3-b80e-1354dfe51ca3,train,study,,,,984ce0a2-682d-47a3-b80e-1354dfe51ca3,,,HCA Data Portal,A multimodal single-cell atlas of the early adolescence brain uncovers gene regulation associated with brain development and disease susceptibility
+hca:73769e0a-5fcd-41f4-9083-41ae08bfa4c1,test,study,10.1016/j.jcmgh.2022.02.007,,,73769e0a-5fcd-41f4-9083-41ae08bfa4c1,,,HCA Data Portal,A proximal-to-distal survey of healthy adult human small intestine and colon epithelium by single-cell transcriptomics
+hca:6072616c-8794-4b20-8f52-fb15992ea5a4,test,study,10.1038/s41586-018-0393-7,,,6072616c-8794-4b20-8f52-fb15992ea5a4,,,HCA Data Portal,A revised airway epithelial hierarchy includes CFTR-expressing ionocytes
+hca:6ac8e777-f9a0-4288-b5b0-446e8eba3078,train,study,10.1016/j.jtos.2021.03.010,,,6ac8e777-f9a0-4288-b5b0-446e8eba3078,,,HCA Data Portal,"A single cell atlas of human cornea that defines its development, limbal progenitor cells and their interactions with the immune cells."
+hca:9f17ed7d-9325-4723-a120-b00e48db20c0,train,study,10.15252/msb.20209682,,,9f17ed7d-9325-4723-a120-b00e48db20c0,,,HCA Data Portal,A single cell atlas of the human liver tumor microenvironment
+hca:842605c7-375a-47c5-9e2c-a71c2c00fcad,test,study,10.26508/lsa.202000744,,,842605c7-375a-47c5-9e2c-a71c2c00fcad,,,HCA Data Portal,A single cell atlas of the human proximal epididymis reveals cell-type specific functions and distinct roles for CFTR
+hca:cc95ff89-2e68-4a08-a234-480eca21ce79,train,study,,,,cc95ff89-2e68-4a08-a234-480eca21ce79,,,HCA Data Portal,A single cell immune cell atlas of human hematopoietic system
+hca:a62dae2e-cd69-4d5c-b5f8-4f7e8abdbafa,train,study,10.1038/s41591-020-0844-1,,,a62dae2e-cd69-4d5c-b5f8-4f7e8abdbafa,,,HCA Data Portal,A single-cell and single-nucleus RNA-seq toolbox for fresh and frozen human tumors.
+hca:6663070f-fd8b-41a9-a479-2d1e07afa201,train,study,10.1101/2021.03.02.433590,,,6663070f-fd8b-41a9-a479-2d1e07afa201,,,HCA Data Portal,A single-cell atlas of breast cancer cell lines to study tumour heterogeneity and drug response
+hca:c31fa434-c9ed-4263-a9b6-d9ffb9d44005,train,study,10.1016/j.cell.2021.10.024,,,c31fa434-c9ed-4263-a9b6-d9ffb9d44005,,,HCA Data Portal,A single-cell atlas of chromatin accessibility in the human genome
+hca:dcc28fb3-7bab-48ce-bc4b-684c00e133ce,train,study,10.1038/s41593-019-0539-4,,,dcc28fb3-7bab-48ce-bc4b-684c00e133ce,,,HCA Data Portal,A single-cell atlas of entorhinal cortex from individuals with Alzheimer's disease reveals cell-type-specific gene expression regulation.
+hca:fc2a0b4e-1e4a-447b-a097-47b398402f37,train,study,10.1038/s41586-022-04518-2,,,fc2a0b4e-1e4a-447b-a097-47b398402f37,,,HCA Data Portal,A single-cell atlas of human and mouse white adipose tissue
+hca:d3446f0c-30f3-4a12-b7c3-6af877c7bb2d,train,study,10.1016/j.isci.2021.102405,,,d3446f0c-30f3-4a12-b7c3-6af877c7bb2d,,,HCA Data Portal,A single-cell atlas of human teeth
+hca:a004b150-1c36-4af6-9bbd-070c06dbc17d,train,study,10.1016/j.xcrm.2021.100219,,,a004b150-1c36-4af6-9bbd-070c06dbc17d,,,HCA Data Portal,A single-cell atlas of the healthy breast tissues reveals clinically relevant clusters of breast epithelial cells
+hca:1defdada-a365-44ad-9b29-443b06bd11d6,train,study,10.1038/s41586-019-0933-9,,,1defdada-a365-44ad-9b29-443b06bd11d6,,,HCA Data Portal,A single-cell molecular map of mouse gastrulation and early organogenesis
+hca:92afaa56-d501-481e-a027-dddd72212ba8,test,study,10.1016/j.xgen.2022.100108,,,92afaa56-d501-481e-a027-dddd72212ba8,,,HCA Data Portal,A single-cell regulatory map of postnatal lung alveologenesis in humans and mice
+hca:1cd1f41f-f81a-486b-a05b-66ec60f81dcf,train,study,10.1126/sciadv.aau4788,,,1cd1f41f-f81a-486b-a05b-66ec60f81dcf,,,HCA Data Portal,A single-cell survey of the human first-trimester placenta and decidua
+hca:e255b1c6-1143-4fa6-83a8-528f15b41038,train,study,10.1038/s41556-023-01108-w,,,e255b1c6-1143-4fa6-83a8-528f15b41038,,,HCA Data Portal,A single-cell transcriptome atlas of human early embryogenesis
+ncbi_gds:200247635,train,study,,,,,GSE247635,,NCBI GEO DataSets,Single-cell RNA-sequencing of human spleens reveals an IDO-1+ Tolerogenic Dendritic Cell subset in pancreatic cancer patients that is absent in normal individuals.
+ncbi_gds:200201333,train,study,,,,,GSE201333,,NCBI GEO DataSets,Tabula Sapiens
+ncbi_gds:200114412,test,study,,,,,GSE114412,,NCBI GEO DataSets,Charting in vitro beta cell differentiation by single cell RNA sequencing
+ncbi_gds:200084133,train,study,,,,,GSE84133,,NCBI GEO DataSets,A single-cell transcriptomic map of the human and mouse pancreas reveals inter- and intra-cell population structure
+ncbi_sra:34604995,train,study,,,,,,SRR30134462,NCBI SRA,ncbi_sra:34604995
+ncbi_sra:34604994,train,study,,,,,,SRR30134463,NCBI SRA,ncbi_sra:34604994

@@ -1,0 +1,5 @@
+record_id,source,dataset_name,role,model_name,corpus_name,training_disclosure,doi,pmid,geo_accession,bioproject,organism,tissue,disease,assay,n_cells,year,authors,title,url
+corpus_scgpt_lung,scGPT,scGPT atlas lung subset,corpus,scGPT,scGPT 33M atlas,partial,10.1038/s41586-demo,12345678,GSE12345,PRJNA12345,homo sapiens,lung,normal,10x 3' v3,584000,2023,Sikkema et al,Integrated human lung cell atlas,
+corpus_geneformer_pbmc,Geneformer,Geneformer immune corpus,corpus,Geneformer,Genecorpus,summary,,23456789,,PRJNA99999,homo sapiens,blood,normal,10x 5' v2,120000,2024,Example et al,PBMC immune cell benchmark dataset,
+corpus_unknown,AIDO,AIDO undisclosed summary corpus,corpus,AIDO.Cell,scFoundation curated 50M,summary,,,,,homo sapiens,multiple,,10x,,2024,,Large curated public single cell corpus,
+

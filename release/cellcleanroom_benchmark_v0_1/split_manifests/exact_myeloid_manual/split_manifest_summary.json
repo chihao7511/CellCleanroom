@@ -1,0 +1,68 @@
+{
+  "donor_counts": {
+    "582C": 291,
+    "621B": 175,
+    "637C": 340,
+    "640C": 509,
+    "A29": 534,
+    "A31": 489,
+    "A35": 462,
+    "A36": 526,
+    "A37": 291,
+    "A52": 414,
+    "D496": 412,
+    "D503": 557
+  },
+  "h5ad": "outputs/scgpt_embedding_pilot/myeloid_stratified_donor_label_5000.h5ad",
+  "label_counts": {
+    "Alveolar macrophages": 760,
+    "Classical monocytes": 1186,
+    "DC1": 184,
+    "DC2": 665,
+    "Erythrophagocytic macrophages": 678,
+    "Intermediate macrophages": 247,
+    "Intestinal macrophages": 150,
+    "Nonclassical monocytes": 871,
+    "migDC": 259
+  },
+  "label_field": "Manually_curated_celltype",
+  "manifest_csv": "outputs/cellcleanroom_task_splits/exact_myeloid_manual/cell_split_manifest.csv",
+  "n_cells_in_manifest": 5000,
+  "random_repeats": 10,
+  "random_test_counts": {
+    "random_0": 1037,
+    "random_1": 983,
+    "random_2": 1010,
+    "random_3": 1006,
+    "random_4": 978,
+    "random_5": 980,
+    "random_6": 989,
+    "random_7": 958,
+    "random_8": 1030,
+    "random_9": 983
+  },
+  "split_design": {
+    "donor_heldout": "each donor_id value defines one heldout test group",
+    "random_cell": "deterministic 80/20 cell-level splits by row index and repeat seed",
+    "tissue_heldout": "each tissue value defines one heldout test group"
+  },
+  "task_id": "exact_myeloid_manual",
+  "tissue_counts": {
+    "blood": 287,
+    "bone marrow": 491,
+    "caecum": 10,
+    "duodenum": 30,
+    "ileum": 9,
+    "jejunal epithelium": 74,
+    "jejunum lamina propria": 203,
+    "liver": 640,
+    "lung": 1463,
+    "mesenteric lymph node": 218,
+    "omentum": 43,
+    "sigmoid colon": 1,
+    "skeletal muscle tissue": 42,
+    "spleen": 1207,
+    "thoracic lymph node": 278,
+    "transverse colon": 4
+  }
+}

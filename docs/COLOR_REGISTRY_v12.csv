@@ -1,0 +1,18 @@
+semantic_key,label,hex,marker,line_style,fill_rule,notes
+ink,Primary ink,#1E2428,,,solid,Near-black text and axes
+muted,Secondary ink,#69757C,,,solid,Secondary labels
+grid,Grid,#DDE4E7,,,solid,Subtle guides only
+exact,Exact overlap,#C65F43,o,solid,solid,Vermilion plus filled circle
+possible,Possible overlap,#D6A13A,D,solid,solid,Amber plus diamond
+unknown,Unknown,#B7C1C7,o,solid,open,Cool gray plus open circle; never relabel as clean
+screened_low_risk,Screened low risk,#247F72,o,dashed,open,Teal plus open circle
+prior,Label prior,#747D82,o,solid,solid,Neutral baseline
+hvg,HVG expression,#237A8A,o,solid,solid,Blue-teal baseline
+scgpt,scGPT,#C65F43,o,solid,solid,Vermilion
+geneformer,Geneformer,#2F7D57,s,solid,solid,Green plus square
+uce4,UCE 4-layer,#9A83BD,D,solid,solid,Light violet plus diamond
+uce33,UCE 33-layer,#66549B,^,solid,solid,Dark violet plus triangle
+retain,Retain,#176C62,o,solid,solid,Primary retained candidate
+backup,Backup,#3D78A8,s,solid,solid,Secondary analysis-ready candidate
+warning,Retain with warning,#A37B2C,D,dashed,solid,Requires bounded interpretation
+reject,Reject,#8A9398,x,solid,open,Metadata or design rejection

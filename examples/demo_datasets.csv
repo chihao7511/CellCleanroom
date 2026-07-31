@@ -1,0 +1,5 @@
+record_id,source,dataset_name,role,doi,pmid,geo_accession,bioproject,organism,tissue,disease,assay,n_cells,year,authors,title,url
+bench_hlca_1,CELLxGENE,Human Lung Cell Atlas benchmark,benchmark,10.1038/s41586-demo,12345678,GSE12345,PRJNA12345,homo sapiens,lung,normal,10x 3' v3,584000,2023,Sikkema et al,An integrated cell atlas of the human lung,
+bench_pbmc_1,OpenProblems,PBMC immune annotation benchmark,benchmark,,23456789,GSE99999,PRJNA99999,homo sapiens,blood,normal,10x 5' v2,120000,2024,Example et al,PBMC immune cell benchmark,
+bench_sparse,UnknownPortal,Minimal metadata benchmark,benchmark,,,,,homo sapiens,brain,,snRNA-seq,,2025,,,
+

@@ -1,0 +1,64 @@
+{
+  "donor_counts": {
+    "TSP10": 788,
+    "TSP14": 1135,
+    "TSP2": 347,
+    "TSP21": 883
+  },
+  "h5ad": "outputs/tabula_sapiens_extension/tabula_skin_stratified_tissue_label_5000.h5ad",
+  "label_counts": {
+    "B cell": 7,
+    "CD4-positive, alpha-beta T cell": 246,
+    "CD8-positive, alpha-beta T cell": 290,
+    "Langerhans cell": 76,
+    "T cell": 241,
+    "activated CD4-positive, alpha-beta T cell": 1,
+    "basophil": 8,
+    "endothelial cell": 320,
+    "epithelial cell": 8,
+    "erythrocyte": 5,
+    "fibroblast": 304,
+    "keratocyte": 14,
+    "macrophage": 279,
+    "mast cell": 241,
+    "mature NK T cell": 33,
+    "melanocyte": 106,
+    "muscle cell": 1,
+    "myeloid dendritic cell": 108,
+    "natural killer cell": 64,
+    "neutrophil": 133,
+    "plasma cell": 86,
+    "regulatory T cell": 203,
+    "sebocyte": 135,
+    "smooth muscle cell": 240,
+    "stromal cell": 4
+  },
+  "label_field": "cell_type",
+  "manifest_csv": "outputs/cellcleanroom_task_splits/exact_tabula_sapiens_skin_celltype/cell_split_manifest.csv",
+  "n_cells_in_manifest": 3153,
+  "random_repeats": 10,
+  "random_test_counts": {
+    "random_0": 642,
+    "random_1": 608,
+    "random_2": 618,
+    "random_3": 594,
+    "random_4": 634,
+    "random_5": 612,
+    "random_6": 624,
+    "random_7": 601,
+    "random_8": 635,
+    "random_9": 619
+  },
+  "split_design": {
+    "donor_heldout": "each donor_id value defines one heldout test group",
+    "random_cell": "deterministic 80/20 cell-level splits by row index and repeat seed",
+    "tissue_heldout": "each tissue value defines one heldout test group"
+  },
+  "task_id": "exact_tabula_sapiens_skin_celltype",
+  "tissue_counts": {
+    "buccal mucosa": 289,
+    "skin of abdomen": 901,
+    "skin of body": 1077,
+    "skin of chest": 886
+  }
+}

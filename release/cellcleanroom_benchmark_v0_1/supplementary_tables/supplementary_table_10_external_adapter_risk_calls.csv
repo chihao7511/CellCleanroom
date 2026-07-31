@@ -1,0 +1,25 @@
+benchmark,corpus,risk,score,matched_fields,notes
+external_tabula_skin_demo,corpus_scgpt_cellxgene_may2023,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_tabula_skin_demo,corpus_scgpt_tabula_sapiens_component,exact,1.0,doi,Shared stable accession or publication identifier.
+external_tabula_skin_demo,corpus_scgpt_cross_tissue_immune_component,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_tabula_skin_demo,corpus_geneformer_pancreas_overlap,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_tabula_skin_demo,corpus_scprint_cellxgene_lts20231215,unknown,0.0,,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_tabula_skin_demo,corpus_bionemo_cellxgene_20231215,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_cross_tissue_immune_demo,corpus_scgpt_cellxgene_may2023,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_cross_tissue_immune_demo,corpus_scgpt_tabula_sapiens_component,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_cross_tissue_immune_demo,corpus_scgpt_cross_tissue_immune_component,exact,1.0,doi,Shared stable accession or publication identifier.
+external_cross_tissue_immune_demo,corpus_geneformer_pancreas_overlap,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_cross_tissue_immune_demo,corpus_scprint_cellxgene_lts20231215,unknown,0.0,,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_cross_tissue_immune_demo,corpus_bionemo_cellxgene_20231215,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_pancreas_geneformer_demo,corpus_scgpt_cellxgene_may2023,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_pancreas_geneformer_demo,corpus_scgpt_tabula_sapiens_component,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_pancreas_geneformer_demo,corpus_scgpt_cross_tissue_immune_component,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_pancreas_geneformer_demo,corpus_geneformer_pancreas_overlap,exact,1.0,geo_accession,Shared stable accession or publication identifier.
+external_pancreas_geneformer_demo,corpus_scprint_cellxgene_lts20231215,unknown,0.0,,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_pancreas_geneformer_demo,corpus_bionemo_cellxgene_20231215,unknown,0.524,disease;assay;organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_sparse_unknown_demo,corpus_scgpt_cellxgene_may2023,unknown,0.231,organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_sparse_unknown_demo,corpus_scgpt_tabula_sapiens_component,unknown,0.231,organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_sparse_unknown_demo,corpus_scgpt_cross_tissue_immune_component,unknown,0.231,organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_sparse_unknown_demo,corpus_geneformer_pancreas_overlap,unknown,0.231,organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_sparse_unknown_demo,corpus_scprint_cellxgene_lts20231215,unknown,0.0,,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.
+external_sparse_unknown_demo,corpus_bionemo_cellxgene_20231215,unknown,0.231,organism,Model corpus disclosure is incomplete; absence of overlap evidence is not evidence of cleanliness.

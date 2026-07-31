@@ -1,0 +1,92 @@
+[
+  {
+    "column_count": 6,
+    "description": "Pairwise exact, possible, and unknown calls between benchmark targets and corpus disclosures.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_1_target_vs_corpus_calls.csv",
+    "row_count": 324,
+    "source": "outputs/cross_portal_preanalysis_skip/target_vs_corpus_calls.csv",
+    "table_id": "Supplementary_Table_1",
+    "title": "Benchmark-versus-corpus overlap-risk calls"
+  },
+  {
+    "column_count": 11,
+    "description": "Study-level train/test assignments for metadata-level isolation analysis.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_2_study_clean_split.csv",
+    "row_count": 110,
+    "source": "outputs/cross_portal_preanalysis_skip/study_clean_split.csv",
+    "table_id": "Supplementary_Table_2",
+    "title": "Study-level split assignment"
+  },
+  {
+    "column_count": 13,
+    "description": "Task-by-feature-layer registry for promoted benchmark tasks.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_3_benchmark_tasks.csv",
+    "row_count": 29,
+    "source": "outputs/cellcleanroom_benchmark_tasks.csv",
+    "table_id": "Supplementary_Table_3",
+    "title": "CellCleanroom benchmark task cards"
+  },
+  {
+    "column_count": 6,
+    "description": "Index of deterministic per-cell random, donor-heldout, and tissue-heldout split manifests.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_4_task_split_manifest_index.csv",
+    "row_count": 8,
+    "source": "outputs/cellcleanroom_task_split_manifest_index.csv",
+    "table_id": "Supplementary_Table_4",
+    "title": "Per-task split manifest index"
+  },
+  {
+    "column_count": 16,
+    "description": "Random-cell, donor-heldout, and tissue-heldout performance for all task-feature rows.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_5_integrated_probe_summary.csv",
+    "row_count": 29,
+    "source": "outputs/final_integrated_probe_summary.csv",
+    "table_id": "Supplementary_Table_5",
+    "title": "Integrated probe summary"
+  },
+  {
+    "column_count": 20,
+    "description": "Bootstrap intervals and sign frequencies for non-label-prior split deltas.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_6_bootstrap_uncertainty.csv",
+    "row_count": 21,
+    "source": "outputs/final_integrated_probe_uncertainty.csv",
+    "table_id": "Supplementary_Table_6",
+    "title": "Bootstrap uncertainty for split deltas"
+  },
+  {
+    "column_count": 14,
+    "description": "Task-matched feature-layer deltas after subtracting label-prior split deltas.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_7_label_prior_adjusted_deltas.csv",
+    "row_count": 21,
+    "source": "outputs/final_integrated_probe_adjusted_deltas.csv",
+    "table_id": "Supplementary_Table_7",
+    "title": "Label-prior-adjusted probe deltas"
+  },
+  {
+    "column_count": 19,
+    "description": "Retained, backup, warning, and rejected expansion candidates with gate evidence.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_8_phase2_candidate_gates.csv",
+    "row_count": 12,
+    "source": "outputs/phase2_expansion/phase2_candidate_gate_summary.csv",
+    "table_id": "Supplementary_Table_8",
+    "title": "Phase 2 candidate gate summary"
+  },
+  {
+    "column_count": 14,
+    "description": "Demo external task registry after normalization and corpus-risk scoring.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_9_external_adapter_candidates.csv",
+    "row_count": 4,
+    "source": "outputs/external_benchmark_adapter/demo/external_benchmark_candidate_summary.csv",
+    "table_id": "Supplementary_Table_9",
+    "title": "External benchmark adapter candidate summary"
+  },
+  {
+    "column_count": 6,
+    "description": "Pairwise benchmark-corpus risk calls for the external adapter demonstration.",
+    "release_path": "outputs/supplementary_tables/supplementary_table_10_external_adapter_risk_calls.csv",
+    "row_count": 24,
+    "source": "outputs/external_benchmark_adapter/demo/external_benchmark_risk_calls.csv",
+    "table_id": "Supplementary_Table_10",
+    "title": "External benchmark adapter risk calls"
+  }
+]

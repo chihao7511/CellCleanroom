@@ -1,0 +1,5 @@
+record_id,source,dataset_name,role,model_name,model_version,corpus_name,training_disclosure,doi,pmid,geo_accession,sra_accession,ena_accession,bioproject,arrayexpress_accession,cellxgene_dataset_id,hca_project_id,scp_study_id,organism,tissue,disease,assay,technology,n_cells,n_samples,n_donors,year,authors,title,license,url
+template_scgpt_001,scGPT,Replace with disclosed training dataset,corpus,scGPT,unknown,scGPT public atlas,partial,,,,,,,,,,,,homo sapiens,,,,,,,,,,,
+template_geneformer_001,Geneformer,Replace with disclosed training dataset,corpus,Geneformer,unknown,Genecorpus,summary,,,,,,,,,,,,homo sapiens,,,,,,,,,,,
+template_aido_001,AIDO.Cell,Replace with disclosed training dataset,corpus,AIDO.Cell,unknown,scFoundation curated corpus,summary,,,,,,,,,,,,homo sapiens,,,,,,,,,,,
+

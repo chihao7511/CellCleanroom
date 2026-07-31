@@ -1,0 +1,80 @@
+figure_set: "CellCleanroom publication figures v14"
+scope: "13 main figures; 134 panels; no supplementary figures"
+overall_pass: true
+assistant_visual_review: "PENDING_FINAL_RENDER_REVIEW"
+human_visual_signoff: "PENDING"
+counts:
+  figures: 13
+  panels: 134
+  panel_exports: 402
+  assembled_exports: 39
+checks:
+  storyboard_contract:
+    pass: true
+    rows: 134
+    per_figure:
+      Figure01: 8
+      Figure02: 10
+      Figure03: 10
+      Figure04: 10
+      Figure05: 12
+      Figure06: 10
+      Figure07: 10
+      Figure08: 12
+      Figure09: 10
+      Figure10: 10
+      Figure11: 10
+      Figure12: 10
+      Figure13: 12
+    failures:
+      []
+  complete_expected_files:
+    pass: true
+    missing:
+      []
+    empty:
+      []
+  single_page_pdfs:
+    pass: true
+    files_checked: 13
+    failures:
+      []
+  embedded_vector_fonts:
+    pass: true
+    font_records: 294
+    failures:
+      []
+  editable_svg_text:
+    pass: true
+    files_checked: 147
+    failures:
+      []
+  panel_letters_present:
+    pass: true
+    files_checked: 134
+    failures:
+      []
+  png_resolution:
+    pass: true
+    panel_minimum_long_edge: 1200
+    assembled_minimum_long_edge: 3000
+    failures:
+      []
+  no_placeholders:
+    pass: true
+    failures:
+      []
+  minimum_source_font_size:
+    pass: true
+    minimum_points: 6.0
+    failures:
+      []
+  no_caption_like_canvas_prose:
+    pass: true
+    failures:
+      []
+  unknown_semantics:
+    pass: true
+    unknown_label: "Unknown"
+    unknown_fill: "none"
+    low_risk_label: "Screened low risk"

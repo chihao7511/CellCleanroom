@@ -1,0 +1,13 @@
+compartment,label_field,feature_layer,adjusted_delta,control_compartment,control_adjusted_delta,adjusted_delta_minus_control
+b_cell,Manually_curated_celltype,hvg1000_expression,0.0358,skin_epithelial_control,0.133,-0.0972
+b_cell,Manually_curated_celltype,scgpt_cp_embedding,0.0095,skin_epithelial_control,0.087,-0.0775
+myeloid,Manually_curated_celltype,hvg1000_expression,0.0895,skin_epithelial_control,0.133,-0.0435
+myeloid,Manually_curated_celltype,scgpt_cp_embedding,0.1226,skin_epithelial_control,0.087,0.0356
+t_innate,Manually_curated_celltype,hvg1000_expression,-0.0144,skin_epithelial_control,0.133,-0.1474
+t_innate,Manually_curated_celltype,scgpt_cp_embedding,-0.0389,skin_epithelial_control,0.087,-0.1259
+tabula_sapiens_skin,cell_type,hvg1000_expression,-0.0179,skin_epithelial_control,0.133,-0.1509
+tabula_sapiens_skin,cell_type,scgpt_cp_embedding,0.0056,skin_epithelial_control,0.087,-0.0814
+gse84133_pancreas_donor_buffer,cell_type,hvg1000_expression,-0.0925,skin_epithelial_control,0.133,-0.2255
+plasma_b_gi_secondary_control,cell_type,hvg1000_expression,-0.1035,skin_epithelial_control,0.133,-0.2365
+tabula_sapiens_endothelium_warning,cell_type,hvg1000_expression,0.1605,skin_epithelial_control,0.133,0.0275
+tabula_sapiens_endothelium_warning,cell_type,scgpt_cp_embedding,-0.0001,skin_epithelial_control,0.087,-0.0871

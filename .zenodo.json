@@ -1,0 +1,29 @@
+{
+  "title": "CellCleanroom: genealogy-aware evaluation for single-cell foundation-model benchmarks",
+  "description": "Version 0.1.0 of the CellCleanroom code and compact benchmark release, including genealogy records, grouped split manifests, evaluation summaries, final figures and machine-readable supplementary tables.",
+  "creators": [
+    {
+      "name": "Chi, Hao"
+    },
+    {
+      "name": "Chen, Shaoqiu"
+    },
+    {
+      "name": "Yang, Hua"
+    },
+    {
+      "name": "Deng, Youping"
+    }
+  ],
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "upload_type": "software",
+  "keywords": [
+    "single-cell genomics",
+    "foundation models",
+    "data provenance",
+    "benchmark leakage",
+    "grouped validation"
+  ]
+}
+

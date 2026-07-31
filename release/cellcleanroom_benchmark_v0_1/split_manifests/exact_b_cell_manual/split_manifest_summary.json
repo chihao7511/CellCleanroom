@@ -1,0 +1,70 @@
+{
+  "donor_counts": {
+    "582C": 382,
+    "621B": 285,
+    "637C": 274,
+    "640C": 455,
+    "A29": 414,
+    "A31": 442,
+    "A35": 436,
+    "A36": 480,
+    "A37": 324,
+    "A52": 246,
+    "D496": 398,
+    "D503": 416
+  },
+  "h5ad": "outputs/scgpt_embedding_pilot/b_cell_stratified_donor_label_5000.h5ad",
+  "label_counts": {
+    "ABCs": 41,
+    "GC_B (I)": 308,
+    "GC_B (II)": 154,
+    "Memory B cells": 919,
+    "Naive B cells": 960,
+    "Plasma cells": 801,
+    "Plasmablasts": 498,
+    "Pre-B": 75,
+    "Pro-B": 39,
+    "T/B doublets": 757
+  },
+  "label_field": "Manually_curated_celltype",
+  "manifest_csv": "outputs/cellcleanroom_task_splits/exact_b_cell_manual/cell_split_manifest.csv",
+  "n_cells_in_manifest": 4552,
+  "random_repeats": 10,
+  "random_test_counts": {
+    "random_0": 948,
+    "random_1": 897,
+    "random_2": 921,
+    "random_3": 893,
+    "random_4": 892,
+    "random_5": 909,
+    "random_6": 903,
+    "random_7": 878,
+    "random_8": 934,
+    "random_9": 900
+  },
+  "split_design": {
+    "donor_heldout": "each donor_id value defines one heldout test group",
+    "random_cell": "deterministic 80/20 cell-level splits by row index and repeat seed",
+    "tissue_heldout": "each tissue value defines one heldout test group"
+  },
+  "task_id": "exact_b_cell_manual",
+  "tissue_counts": {
+    "blood": 61,
+    "bone marrow": 325,
+    "caecum": 63,
+    "duodenum": 43,
+    "ileum": 13,
+    "jejunal epithelium": 45,
+    "jejunum lamina propria": 234,
+    "liver": 103,
+    "lung": 38,
+    "mesenteric lymph node": 427,
+    "omentum": 5,
+    "sigmoid colon": 10,
+    "skeletal muscle tissue": 7,
+    "spleen": 1918,
+    "thoracic lymph node": 1213,
+    "thymus": 2,
+    "transverse colon": 45
+  }
+}

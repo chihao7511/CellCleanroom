@@ -1,0 +1,20 @@
+{
+  "benchmark_count": 4,
+  "best_risk_counts": {
+    "exact": 3,
+    "unknown": 1
+  },
+  "corpus_count": 6,
+  "outputs": {
+    "candidate_summary_csv": "external_benchmark_candidate_summary.csv",
+    "records_csv": "external_benchmark_records.csv",
+    "records_json": "external_benchmark_records.json",
+    "risk_calls_csv": "external_benchmark_risk_calls.csv",
+    "risk_calls_json": "external_benchmark_risk_calls.json"
+  },
+  "risk_call_count": 24,
+  "risk_call_counts": {
+    "exact": 3,
+    "unknown": 21
+  }
+}

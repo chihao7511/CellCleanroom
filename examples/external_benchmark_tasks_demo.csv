@@ -1,0 +1,5 @@
+task_id,source,benchmark_name,role,doi,pmid,geo_accession,bioproject,organism,tissue,disease,assay,n_cells,n_donors,year,authors,title,url,label_field,task_type
+external_tabula_skin_demo,ExternalRegistryDemo,Tabula Sapiens skin cell-type benchmark,benchmark,10.1126/science.abl4896,,,,Homo sapiens,skin,normal,mixed,17786,4,2021,Tabula Sapiens Consortium,Tabula Sapiens skin benchmark,,cell_type,cell_type_annotation
+external_cross_tissue_immune_demo,ExternalRegistryDemo,Cross-tissue immune B-cell subtype benchmark,benchmark,10.1126/science.abl5197,,,,Homo sapiens,blood; lymph node; spleen; thymus,normal,mixed,4552,11,2022,Teichmann lab,Cross-tissue immune B-cell benchmark,,Manually_curated_celltype,cell_subtype_annotation
+external_pancreas_geneformer_demo,ExternalRegistryDemo,Human pancreas Geneformer overlap benchmark,benchmark,,,"GSE84133",,Homo sapiens,pancreas,normal,mixed,8569,,2016,,Human pancreas benchmark with GSE84133,,cell_type,cell_type_annotation
+external_sparse_unknown_demo,ExternalRegistryDemo,Sparse-brain benchmark,benchmark,,,,,Homo sapiens,brain,,snRNA-seq,,,2025,,Sparse public brain benchmark,,cell_type,cell_type_annotation

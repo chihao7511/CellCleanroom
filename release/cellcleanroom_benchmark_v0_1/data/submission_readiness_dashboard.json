@@ -1,0 +1,116 @@
+{
+  "criteria": [
+    {
+      "name": "Validated release bundle",
+      "observed": true,
+      "rationale": "Required infrastructure is present.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 1.0
+    },
+    {
+      "name": "Validated registry schemas",
+      "observed": true,
+      "rationale": "Task, Phase 2, and external-adapter schemas pass validation.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 1.0
+    },
+    {
+      "name": "Main benchmark task count",
+      "observed": 8,
+      "rationale": "Safer 20+ target is 8-10 promoted tasks.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 8
+    },
+    {
+      "name": "Exact-overlap task count",
+      "observed": 6,
+      "rationale": "Current exact-overlap evidence is solid but could use one more family/task.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 5
+    },
+    {
+      "name": "Low-risk control count",
+      "observed": 2,
+      "rationale": "A second promoted low-risk control would strengthen reviewer confidence.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 2
+    },
+    {
+      "name": "Independent exact atlas families",
+      "observed": 3,
+      "rationale": "Exact families now include cross-tissue immune, Tabula Sapiens, and GSE84133 pancreas.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 3
+    },
+    {
+      "name": "Embedding model layers",
+      "observed": 4,
+      "rationale": "Model-layer breadth is now adequate for a methods/resource paper.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 4
+    },
+    {
+      "name": "Phase 2 candidate gates",
+      "observed": 12,
+      "rationale": "More screened candidates would strengthen the gate as a resource.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 12
+    },
+    {
+      "name": "Rejected/downgraded candidates",
+      "observed": 9,
+      "rationale": "Candidate rejection is already a strong governance signal.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 5
+    },
+    {
+      "name": "External adapter demonstration",
+      "observed": 4,
+      "rationale": "External benchmark adapter is present and validated.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 4
+    },
+    {
+      "name": "Supplementary table bundle",
+      "observed": 10,
+      "rationale": "Submission-oriented supplementary tables are built.",
+      "score": 1.0,
+      "status": "pass",
+      "target": 10
+    }
+  ],
+  "remaining_gaps": [],
+  "score": 1.0,
+  "summary": {
+    "embedding_layers": [
+      "geneformer_v1_embedding",
+      "scgpt_cp_embedding",
+      "uce_33l_embedding",
+      "uce_4l_embedding"
+    ],
+    "exact_dataset_families": [
+      "cross_tissue_immune",
+      "gse84133_pancreas",
+      "tabula_sapiens"
+    ],
+    "exact_tasks": 6,
+    "external_adapter_benchmarks": 4,
+    "lowrisk_controls": 2,
+    "main_tasks": 8,
+    "phase2_candidates": 12,
+    "phase2_rejected": 9,
+    "phase2_retained_or_backup": 3,
+    "supplementary_tables": 10
+  },
+  "verdict": "20_plus_push_ready_with_polishing"
+}

@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cellcleanroom"
+version = "0.1.0"
+description = "Genealogy-aware evaluation for single-cell foundation-model benchmarks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "Hao Chi" },
+  { name = "Shaoqiu Chen" },
+  { name = "Hua Yang" },
+  { name = "Youping Deng", email = "dengy@hawaii.edu" },
+]
+dependencies = [
+  "networkx>=3.2",
+  "requests>=2.31",
+]
+
+[project.scripts]
+cellcleanroom = "cellcleanroom.cli:main"
+
+[project.optional-dependencies]
+analysis = [
+  "anndata>=0.10",
+  "h5py>=3.10",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
+]
+models = [
+  "datasets>=2.18",
+  "torch>=2.1",
+  "transformers>=4.38",
+]
+test = [
+  "anndata>=0.10",
+  "h5py>=3.10",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pytest>=8",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
+]
+
+[tool.setuptools.packages.find]
+include = ["cellcleanroom*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

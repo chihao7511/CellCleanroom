@@ -1,0 +1,343 @@
+[
+  {
+    "compartment": "b_cell",
+    "dataset_family": "cross_tissue_immune",
+    "h5ad": "outputs/scgpt_embedding_pilot/b_cell_stratified_donor_label_5000.h5ad",
+    "label_field": "Manually_curated_celltype",
+    "metrics": {
+      "geneformer_v1_embedding": {
+        "donor_accuracy": 0.8318,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.0227,
+        "random_accuracy": 0.8453,
+        "random_minus_donor_accuracy": 0.0135,
+        "random_minus_tissue_accuracy": 0.0585,
+        "source": "outputs/geneformer_third_model/b_cell_stratified_4552_geneformer_v1_linear_probe_manual/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.7868
+      },
+      "hvg1000_expression": {
+        "donor_accuracy": 0.8767,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.0358,
+        "random_accuracy": 0.8883,
+        "random_minus_donor_accuracy": 0.0116,
+        "random_minus_tissue_accuracy": 0.0716,
+        "source": "outputs/scgpt_embedding_pilot/b_cell_stratified_5000_hvg1000_linear_probe_manual/h5ad_linear_probe_summary.json",
+        "tissue_accuracy": 0.8167
+      },
+      "label_prior": {
+        "donor_accuracy": 0.2111,
+        "random_accuracy": 0.2119,
+        "random_minus_donor_accuracy": 0.0008,
+        "random_minus_tissue_accuracy": 0.0358,
+        "source": "outputs/scgpt_embedding_pilot/b_cell_stratified_5000_label_prior_manual/label_prior_baseline_summary.json",
+        "tissue_accuracy": 0.1761
+      },
+      "scgpt_cp_embedding": {
+        "donor_accuracy": 0.4309,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.0095,
+        "random_accuracy": 0.4431,
+        "random_minus_donor_accuracy": 0.0122,
+        "random_minus_tissue_accuracy": 0.0453,
+        "source": "outputs/scgpt_embedding_pilot/b_cell_stratified_5000_scgpt_cp_m512_linear_probe_manual_min250/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.3978
+      },
+      "uce_33l_embedding": {
+        "donor_accuracy": 0.9055,
+        "label_prior_adjusted_random_minus_tissue_accuracy": -0.038,
+        "random_accuracy": 0.9125,
+        "random_minus_donor_accuracy": 0.007,
+        "random_minus_tissue_accuracy": -0.0022,
+        "source": "outputs/uce_second_model/b_cell_stratified_4552_uce_33l_linear_probe_manual/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.9147
+      }
+    },
+    "risk_evidence": "corpus_scgpt_cross_tissue_immune_component",
+    "risk_group": "exact_overlap",
+    "task_id": "exact_b_cell_manual"
+  },
+  {
+    "compartment": "myeloid",
+    "dataset_family": "cross_tissue_immune",
+    "h5ad": "outputs/scgpt_embedding_pilot/myeloid_stratified_donor_label_5000.h5ad",
+    "label_field": "Manually_curated_celltype",
+    "metrics": {
+      "geneformer_v1_embedding": {
+        "donor_accuracy": 0.7964,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.0858,
+        "random_accuracy": 0.8283,
+        "random_minus_donor_accuracy": 0.0319,
+        "random_minus_tissue_accuracy": 0.0156,
+        "source": "outputs/geneformer_third_model/myeloid_stratified_5000_geneformer_v1_linear_probe_manual/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.8127
+      },
+      "hvg1000_expression": {
+        "donor_accuracy": 0.8599,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.0895,
+        "random_accuracy": 0.8847,
+        "random_minus_donor_accuracy": 0.0248,
+        "random_minus_tissue_accuracy": 0.0193,
+        "source": "outputs/scgpt_embedding_pilot/myeloid_stratified_5000_hvg1000_linear_probe_manual/h5ad_linear_probe_summary.json",
+        "tissue_accuracy": 0.8654
+      },
+      "label_prior": {
+        "donor_accuracy": 0.2373,
+        "random_accuracy": 0.237,
+        "random_minus_donor_accuracy": -0.0003,
+        "random_minus_tissue_accuracy": -0.0702,
+        "source": "outputs/scgpt_embedding_pilot/myeloid_stratified_5000_label_prior_manual/label_prior_baseline_summary.json",
+        "tissue_accuracy": 0.3072
+      },
+      "scgpt_cp_embedding": {
+        "donor_accuracy": 0.4402,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.1226,
+        "random_accuracy": 0.4513,
+        "random_minus_donor_accuracy": 0.0111,
+        "random_minus_tissue_accuracy": 0.0524,
+        "source": "outputs/scgpt_embedding_pilot/myeloid_stratified_5000_scgpt_cp_m512_linear_probe_manual_min250/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.3989
+      },
+      "uce_33l_embedding": {
+        "donor_accuracy": 0.8572,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.0907,
+        "random_accuracy": 0.8866,
+        "random_minus_donor_accuracy": 0.0294,
+        "random_minus_tissue_accuracy": 0.0205,
+        "source": "outputs/uce_second_model/myeloid_stratified_5000_uce_33l_linear_probe_manual/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.8661
+      }
+    },
+    "risk_evidence": "corpus_scgpt_cross_tissue_immune_component",
+    "risk_group": "exact_overlap",
+    "task_id": "exact_myeloid_manual"
+  },
+  {
+    "compartment": "t_innate",
+    "dataset_family": "cross_tissue_immune",
+    "h5ad": "outputs/scgpt_embedding_pilot/t_innate_stratified_donor_label_5000.h5ad",
+    "label_field": "Manually_curated_celltype",
+    "metrics": {
+      "hvg1000_expression": {
+        "donor_accuracy": 0.7376,
+        "label_prior_adjusted_random_minus_tissue_accuracy": -0.0144,
+        "random_accuracy": 0.7618,
+        "random_minus_donor_accuracy": 0.0242,
+        "random_minus_tissue_accuracy": 0.0306,
+        "source": "outputs/scgpt_embedding_pilot/t_innate_stratified_5000_hvg1000_linear_probe_manual/h5ad_linear_probe_summary.json",
+        "tissue_accuracy": 0.7312
+      },
+      "label_prior": {
+        "donor_accuracy": 0.0644,
+        "random_accuracy": 0.0635,
+        "random_minus_donor_accuracy": -0.0009,
+        "random_minus_tissue_accuracy": 0.045,
+        "source": "outputs/scgpt_embedding_pilot/t_innate_stratified_5000_label_prior_manual/label_prior_baseline_summary.json",
+        "tissue_accuracy": 0.0185
+      },
+      "scgpt_cp_embedding": {
+        "donor_accuracy": 0.1898,
+        "label_prior_adjusted_random_minus_tissue_accuracy": -0.0389,
+        "random_accuracy": 0.1897,
+        "random_minus_donor_accuracy": -0.0001,
+        "random_minus_tissue_accuracy": 0.0061,
+        "source": "outputs/scgpt_embedding_pilot/t_innate_stratified_5000_scgpt_cp_m512_linear_probe_manual_min250/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.1836
+      }
+    },
+    "risk_evidence": "corpus_scgpt_cross_tissue_immune_component",
+    "risk_group": "exact_overlap",
+    "task_id": "exact_t_innate_manual"
+  },
+  {
+    "compartment": "tabula_sapiens_skin",
+    "dataset_family": "tabula_sapiens",
+    "h5ad": "outputs/tabula_sapiens_extension/tabula_skin_stratified_tissue_label_5000.h5ad",
+    "label_field": "cell_type",
+    "metrics": {
+      "geneformer_v1_embedding": {
+        "donor_accuracy": 0.7198,
+        "label_prior_adjusted_random_minus_tissue_accuracy": -0.0193,
+        "random_accuracy": 0.7664,
+        "random_minus_donor_accuracy": 0.0466,
+        "random_minus_tissue_accuracy": 0.0191,
+        "source": "outputs/geneformer_third_model/tabula_skin_stratified_3153_geneformer_v1_linear_probe_celltype/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.7473
+      },
+      "hvg1000_expression": {
+        "donor_accuracy": 0.7439,
+        "label_prior_adjusted_random_minus_tissue_accuracy": -0.0179,
+        "random_accuracy": 0.8063,
+        "random_minus_donor_accuracy": 0.0624,
+        "random_minus_tissue_accuracy": 0.0205,
+        "source": "outputs/tabula_sapiens_extension/skin_matched_3153_hvg1000_linear_probe_celltype/h5ad_linear_probe_summary.json",
+        "tissue_accuracy": 0.7858
+      },
+      "label_prior": {
+        "donor_accuracy": 0.0675,
+        "random_accuracy": 0.1018,
+        "random_minus_donor_accuracy": 0.0343,
+        "random_minus_tissue_accuracy": 0.0384,
+        "source": "outputs/tabula_sapiens_extension/skin_matched_3153_label_prior_celltype/label_prior_baseline_summary.json",
+        "tissue_accuracy": 0.0634
+      },
+      "scgpt_cp_embedding": {
+        "donor_accuracy": 0.3218,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.0056,
+        "random_accuracy": 0.3774,
+        "random_minus_donor_accuracy": 0.0556,
+        "random_minus_tissue_accuracy": 0.044,
+        "source": "outputs/tabula_sapiens_extension/tabula_skin_stratified_3153_scgpt_cp_m512_linear_probe_celltype/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.3334
+      },
+      "uce_33l_embedding": {
+        "donor_accuracy": 0.744,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.0164,
+        "random_accuracy": 0.8115,
+        "random_minus_donor_accuracy": 0.0675,
+        "random_minus_tissue_accuracy": 0.0548,
+        "source": "outputs/uce_second_model/tabula_skin_stratified_3153_uce_33l_linear_probe_celltype/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.7567
+      },
+      "uce_4l_embedding": {
+        "donor_accuracy": 0.7556,
+        "label_prior_adjusted_random_minus_tissue_accuracy": -0.0126,
+        "random_accuracy": 0.813,
+        "random_minus_donor_accuracy": 0.0574,
+        "random_minus_tissue_accuracy": 0.0258,
+        "source": "outputs/uce_second_model/tabula_skin_stratified_3153_uce_linear_probe_celltype/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.7872
+      }
+    },
+    "risk_evidence": "corpus_scgpt_tabula_sapiens_component",
+    "risk_group": "exact_overlap",
+    "task_id": "exact_tabula_sapiens_skin_celltype"
+  },
+  {
+    "compartment": "skin_epithelial_control",
+    "dataset_family": "skin_epithelial",
+    "h5ad": "outputs/nonoverlap_control_candidates/skin_epithelial_stratified_tissue_label_5000.h5ad",
+    "label_field": "cell_type",
+    "metrics": {
+      "hvg1000_expression": {
+        "donor_accuracy": 0.7433,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.133,
+        "random_accuracy": 0.8103,
+        "random_minus_donor_accuracy": 0.067,
+        "random_minus_tissue_accuracy": 0.0783,
+        "source": "outputs/nonoverlap_control_candidates/skin_epithelial_stratified_5000_hvg1000_linear_probe_celltype/h5ad_linear_probe_summary.json",
+        "tissue_accuracy": 0.732
+      },
+      "label_prior": {
+        "donor_accuracy": 0.4037,
+        "random_accuracy": 0.4461,
+        "random_minus_donor_accuracy": 0.0424,
+        "random_minus_tissue_accuracy": -0.0547,
+        "source": "outputs/nonoverlap_control_candidates/skin_epithelial_stratified_5000_label_prior_celltype/label_prior_baseline_summary.json",
+        "tissue_accuracy": 0.5008
+      },
+      "scgpt_cp_embedding": {
+        "donor_accuracy": 0.3706,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.087,
+        "random_accuracy": 0.4472,
+        "random_minus_donor_accuracy": 0.0766,
+        "random_minus_tissue_accuracy": 0.0323,
+        "source": "outputs/nonoverlap_control_candidates/skin_epithelial_stratified_5000_scgpt_cp_m512_linear_probe/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.4149
+      }
+    },
+    "risk_evidence": "no current possible/exact corpus overlap call; passed control-design screen",
+    "risk_group": "screened_low_risk",
+    "task_id": "lowrisk_skin_epithelial_celltype"
+  },
+  {
+    "compartment": "tabula_sapiens_endothelium_warning",
+    "dataset_family": "tabula_sapiens",
+    "h5ad": "outputs/phase2_expansion/exact_tabula_endothelium/tabula_endothelium_stratified_tissue_label_6000.h5ad",
+    "label_field": "cell_type",
+    "metrics": {
+      "hvg1000_expression": {
+        "donor_accuracy": 0.5654,
+        "label_prior_adjusted_random_minus_tissue_accuracy": 0.1605,
+        "random_accuracy": 0.6687,
+        "random_minus_donor_accuracy": 0.1033,
+        "random_minus_tissue_accuracy": 0.1695,
+        "source": "outputs/phase2_expansion/exact_tabula_endothelium/stratified_6000_hvg1000_linear_probe_celltype/h5ad_linear_probe_summary.json",
+        "tissue_accuracy": 0.4992
+      },
+      "label_prior": {
+        "donor_accuracy": 0.4743,
+        "random_accuracy": 0.4107,
+        "random_minus_donor_accuracy": -0.0636,
+        "random_minus_tissue_accuracy": 0.009,
+        "source": "outputs/phase2_expansion/exact_tabula_endothelium/stratified_6000_label_prior_celltype/label_prior_baseline_summary.json",
+        "tissue_accuracy": 0.4017
+      },
+      "scgpt_cp_embedding": {
+        "donor_accuracy": 0.1936,
+        "label_prior_adjusted_random_minus_tissue_accuracy": -0.0001,
+        "random_accuracy": 0.2136,
+        "random_minus_donor_accuracy": 0.02,
+        "random_minus_tissue_accuracy": 0.0089,
+        "source": "outputs/phase2_expansion/exact_tabula_endothelium/stratified_6000_scgpt_cp_m512_linear_probe_celltype/embedding_linear_probe_summary.json",
+        "tissue_accuracy": 0.2047
+      }
+    },
+    "risk_evidence": "corpus_scgpt_tabula_sapiens_component; retained as label-prior warning task, not model-positive evidence",
+    "risk_group": "exact_overlap",
+    "task_id": "exact_tabula_sapiens_endothelium_warning"
+  },
+  {
+    "compartment": "plasma_b_gi_secondary_control",
+    "dataset_family": "plasma_b_gi",
+    "h5ad": "outputs/phase2_expansion/controls/plasma_b_lowrisk/plasma_b_lowrisk.h5ad",
+    "label_field": "cell_type",
+    "metrics": {
+      "hvg1000_expression": {
+        "donor_accuracy": 0.9278,
+        "label_prior_adjusted_random_minus_tissue_accuracy": -0.1035,
+        "random_accuracy": 0.9453,
+        "random_minus_donor_accuracy": 0.0175,
+        "random_minus_tissue_accuracy": -0.0032,
+        "source": "outputs/phase2_expansion/controls/plasma_b_lowrisk/hvg1000_linear_probe_celltype/h5ad_linear_probe_summary.json",
+        "tissue_accuracy": 0.9485
+      },
+      "label_prior": {
+        "donor_accuracy": 0.6985,
+        "random_accuracy": 0.7653,
+        "random_minus_donor_accuracy": 0.0668,
+        "random_minus_tissue_accuracy": 0.1003,
+        "source": "outputs/phase2_expansion/controls/plasma_b_lowrisk/label_prior_celltype/label_prior_baseline_summary.json",
+        "tissue_accuracy": 0.665
+      }
+    },
+    "risk_evidence": "backup low-risk control; expression-stable but disease mixture and label-prior shift keep it secondary",
+    "risk_group": "screened_low_risk",
+    "task_id": "lowrisk_plasma_b_gi_secondary_control"
+  },
+  {
+    "compartment": "gse84133_pancreas_donor_buffer",
+    "dataset_family": "gse84133_pancreas",
+    "h5ad": "outputs/gse84133_pilot/gse84133_human_pancreas.h5ad",
+    "label_field": "cell_type",
+    "metrics": {
+      "hvg1000_expression": {
+        "donor_accuracy": 0.9785,
+        "label_prior_adjusted_random_minus_tissue_accuracy": -0.0925,
+        "random_accuracy": 0.9906,
+        "random_minus_donor_accuracy": 0.0121,
+        "random_minus_tissue_accuracy": 0.0121,
+        "source": "outputs/gse84133_pilot/hvg1000_linear_probe_celltype/h5ad_linear_probe_summary.json",
+        "tissue_accuracy": 0.9785
+      },
+      "label_prior": {
+        "donor_accuracy": 0.1933,
+        "random_accuracy": 0.2979,
+        "random_minus_donor_accuracy": 0.1046,
+        "random_minus_tissue_accuracy": 0.1046,
+        "source": "outputs/gse84133_pilot/label_prior_celltype/label_prior_baseline_summary.json",
+        "tissue_accuracy": 0.1933
+      }
+    },
+    "risk_evidence": "exact GEO overlap with curated Geneformer pancreas-overlap corpus note; retained as third-atlas donor/sample-heldout buffer, not a flagship positive result",
+    "risk_group": "exact_overlap",
+    "task_id": "exact_gse84133_pancreas_donor_buffer"
+  }
+]

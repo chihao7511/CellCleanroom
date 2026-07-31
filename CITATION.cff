@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use CellCleanroom, please cite this software release and the associated manuscript."
+title: "CellCleanroom: genealogy-aware evaluation for single-cell foundation-model benchmarks"
+type: software
+version: 0.1.0
+date-released: 2026-07-30
+repository-code: "https://github.com/chihao7511-cmd/CellCleanroom"
+url: "https://github.com/chihao7511-cmd/CellCleanroom"
+license: Apache-2.0
+authors:
+  - family-names: Chi
+    given-names: Hao
+  - family-names: Chen
+    given-names: Shaoqiu
+  - family-names: Yang
+    given-names: Hua
+  - family-names: Deng
+    given-names: Youping
+    email: dengy@hawaii.edu
+keywords:
+  - single-cell genomics
+  - foundation models
+  - data provenance
+  - benchmark leakage
+  - grouped validation
+
