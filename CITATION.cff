@@ -11,12 +11,16 @@ license: Apache-2.0
 authors:
   - family-names: Chi
     given-names: Hao
+    affiliation: "Department of Quantitative Health Sciences, John A. Burns School of Medicine, University of Hawaii at Manoa"
   - family-names: Chen
     given-names: Shaoqiu
+    affiliation: "Department of Quantitative Health Sciences, John A. Burns School of Medicine, University of Hawaii at Manoa"
   - family-names: Yang
     given-names: Hua
+    affiliation: "Department of Quantitative Health Sciences, John A. Burns School of Medicine, University of Hawaii at Manoa"
   - family-names: Deng
     given-names: Youping
+    affiliation: "Department of Quantitative Health Sciences, John A. Burns School of Medicine, University of Hawaii at Manoa"
     email: dengy@hawaii.edu
 keywords:
   - single-cell genomics

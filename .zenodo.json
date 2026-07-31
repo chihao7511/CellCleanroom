@@ -3,16 +3,20 @@
   "description": "Version 0.1.0 of the CellCleanroom code and compact benchmark release, including genealogy records, grouped split manifests, evaluation summaries, final figures and machine-readable supplementary tables.",
   "creators": [
     {
-      "name": "Chi, Hao"
+      "name": "Chi, Hao",
+      "affiliation": "Department of Quantitative Health Sciences, John A. Burns School of Medicine, University of Hawaii at Manoa"
     },
     {
-      "name": "Chen, Shaoqiu"
+      "name": "Chen, Shaoqiu",
+      "affiliation": "Department of Quantitative Health Sciences, John A. Burns School of Medicine, University of Hawaii at Manoa"
     },
     {
-      "name": "Yang, Hua"
+      "name": "Yang, Hua",
+      "affiliation": "Department of Quantitative Health Sciences, John A. Burns School of Medicine, University of Hawaii at Manoa"
     },
     {
-      "name": "Deng, Youping"
+      "name": "Deng, Youping",
+      "affiliation": "Department of Quantitative Health Sciences, John A. Burns School of Medicine, University of Hawaii at Manoa"
     }
   ],
   "access_right": "open",
@@ -26,4 +30,3 @@
     "grouped validation"
   ]
 }
-
