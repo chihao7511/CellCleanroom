@@ -1,102 +1,74 @@
 # CellCleanroom
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/badge/release-v0.1.0-2f6f6d.svg)](https://github.com/chihao7511-cmd/CellCleanroom/releases/tag/v0.1.0)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21713927.svg)](https://doi.org/10.5281/zenodo.21713927)
+CellCleanroom connects public study provenance with group-aware evaluation
+and reference-sensitive comparisons in single-cell foundation-model benchmarks.
+It separates source linkage, held-out prediction performance, and the
+definition of a relative effect.
 
-CellCleanroom is a genealogy-aware evaluation framework for public single-cell
-foundation-model benchmarks. It separates three questions that are often
-conflated:
+## Current Count-Input Reanalysis
 
-1. Is the evaluation dataset related to a disclosed model-training corpus?
-2. Does performance change when cells are held out by donor or tissue?
-3. Does the interpretation change when the reference task changes?
+The current manuscript is **Study provenance and evaluation sensitivity in
+single-cell foundation model benchmarks**. Its count-input analysis supersedes
+the earlier transformed-input model comparisons for the primary results.
 
-The repository accompanies the manuscript *Genealogy-aware evaluation reveals
-reference dependence in single-cell foundation-model benchmarks*.
+Download both companions and extract them into the same directory:
 
-## What Is Included
+- [Reanalysis code](reanalysis/v8/CellCleanroom_Reanalysis_Code_v8.zip)
+- [Source data and retained predictions](reanalysis/v8/CellCleanroom_Source_Data_v8.zip)
+- [Archive SHA-256 checksums and scope](reanalysis/v8/ARCHIVES.json)
 
-- `cellcleanroom/`: audit, split, registry, adapter and evaluation utilities.
-- `release/cellcleanroom_benchmark_v0_1/`: frozen machine-readable benchmark
-  records, task cards, split manifests and supplementary tables.
-- `figures/`: the 13 manuscript figures from the locked v14 export.
-- `examples/`: toy metadata for a no-download smoke test.
-- `tests/`: self-contained tests for the public code surface.
-- `docs/REPRODUCIBILITY.md`: validation and full-rerun boundaries.
-
-Raw expression matrices, model checkpoints and embedding arrays are not
-redistributed. Their original repositories and licences remain authoritative.
-
-## Installation
+Both archives use the root `CellCleanroom_score_reproduction_v8`. From that
+directory, with Python 3.10 or newer:
 
 ```bash
-git clone https://github.com/chihao7511-cmd/CellCleanroom.git
-cd CellCleanroom
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -e ".[test]"
+python3 -B v8_code_reproduce.py --output ../reproduced_scores
+python3 -B -m unittest discover -s . -p test_v8_code.py -v
 ```
 
-Python 3.10 or newer is required.
+The score-reproduction entry point uses only the Python standard library. It
+recomputes 677 fold records, 87 split summaries, 28 primary effects and 60
+matched-model comparisons from the supplied predictions, checking their
+agreement with frozen tables. There are 534,248 prediction occurrences across
+29 runs, not that many independent cells or biological samples.
 
-## Five-Minute Validation
+This entry point does **not** rerun raw-data processing, embedding inference or
+probe fitting. Source-code snapshots and historical environment records have
+their separately stated scope inside the companion. They do not constitute
+a portable model-inference installation. No raw expression matrices, weights
+or embedding arrays are redistributed. Refer to the companion's source-data
+and third-party notices for attribution and reuse boundaries.
 
-Validate the frozen release:
+Current manuscript figures are numbered 1-8. The repository's legacy
+`figures/` directory contains the earlier 13-figure design and must not be used
+as the current manuscript figure set. This update distributes reproducibility
+materials, not the unapproved manuscript or its current figure artwork.
 
-```bash
-cellcleanroom validate-release
-```
+## Historical Software Release
 
-Run a toy genealogy audit:
+The original [v0.1.0 release](https://github.com/chihao7511-cmd/CellCleanroom/releases/tag/v0.1.0)
+and [DOI 10.5281/zenodo.21713927](https://doi.org/10.5281/zenodo.21713927)
+remain available. That DOI identifies the original release, not the current
+count-input companion. `CITATION.cff`, `release/cellcleanroom_benchmark_v0_1/`,
+the legacy figure directory, and the original validation commands concern that
+historical software release unless explicitly stated otherwise.
 
-```bash
-python -m cellcleanroom.audit \
-  examples/demo_datasets.csv \
-  examples/demo_corpora.csv
-```
+Historical utilities include `cellcleanroom/` for provenance auditing and split
+construction, `examples/` for a toy metadata audit, and `tests/` for the public
+software surface. Installation and validation are documented in
+[the original reproducibility guide](docs/REPRODUCIBILITY.md). Do not substitute
+legacy encoder scores for the count-input tables in the current companion.
 
-Run the public tests:
+## Interpretation
 
-```bash
-pytest -q
-```
-
-## Release Scope
-
-Version `v0.1.0` contains:
-
-- 54 public benchmark targets compared with six disclosed corpus inventories;
-- all 324 target-corpus relationship records;
-- eight fixed evaluation tasks containing 43,354 cells;
-- random-cell, donor-heldout and tissue-heldout summaries;
-- label-prior, HVG-expression, scGPT, Geneformer and UCE feature layers where
-  available;
-- deterministic task and split manifests;
-- candidate admission and exclusion records;
-- final figures and machine-readable supplementary tables.
-
-An exact or possible genealogy relationship is reported as provenance
-evidence. It is not treated as proof of memorization. Unresolved ancestry is
-not labeled clean.
-
-## Reproducibility Boundary
-
-The compact release can be validated without downloading biological matrices
-or foundation-model checkpoints. A full model-level rerun requires the public
-source datasets and the original scGPT, Geneformer and UCE artifacts. See
-[REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) and
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-## Citation
-
-Citation metadata are provided in [`CITATION.cff`](CITATION.cff). The archived
-v0.1.0 release is available at
-[https://doi.org/10.5281/zenodo.21713927](https://doi.org/10.5281/zenodo.21713927).
+The provenance inventory contains 54 public assets and six corpus-disclosure
+records, giving 324 comparisons. Shared publication identifiers describe
+study-level relationships, not cell-level membership or proof of memorization.
+Unresolved relationships are not evidence of independence. Prediction tasks
+retain their recorded donor, nominal-group and label identities; coverage and
+metric definitions must accompany their scores.
 
 ## License
 
-CellCleanroom code is released under the
-[Apache License 2.0](LICENSE). Third-party datasets, model code and checkpoints
-remain subject to their original terms and are not relicensed here.
+Original CellCleanroom code is distributed under [Apache-2.0](LICENSE).
+Third-party datasets, code and model assets retain their own terms. The
+reanalysis archives include their applicable notices and provenance records.

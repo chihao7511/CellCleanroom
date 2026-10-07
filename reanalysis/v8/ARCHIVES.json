@@ -1,0 +1,26 @@
+{
+  "scope": "Count-input reanalysis companion. Reproduce scores from retained predictions, not raw-data/model inference.",
+  "created_date": "2026-10-07",
+  "archives": [
+    {
+      "name": "CellCleanroom_Reanalysis_Code_v8.zip",
+      "sha256": "a6eae271ff606258c71b800e47d589d73eef4873df8730278157b8f315318677",
+      "size_bytes": 1906506,
+      "members": 344
+    },
+    {
+      "name": "CellCleanroom_Source_Data_v8.zip",
+      "sha256": "5a6aa53fc31e8b6163eb5f67d75dadeae80ddbcab6ad2724a9ba32c2cedb951a",
+      "size_bytes": 6182833,
+      "members": 95
+    }
+  ],
+  "primary_effects": 28,
+  "fold_records": 677,
+  "split_summaries": 87,
+  "matched_model_rows": 60,
+  "prediction_occurrences": 534248,
+  "software_license": "Apache-2.0 for project code; see included third-party and dataset notices.",
+  "legacy_doi": "10.5281/zenodo.21713927 identifies original v0.1.0 only.",
+  "author_approval_not_inferred": true
+}
