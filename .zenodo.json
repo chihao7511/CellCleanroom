@@ -1,6 +1,6 @@
 {
   "title": "CellCleanroom: genealogy-aware evaluation for single-cell foundation-model benchmarks",
-  "description": "Version 0.1.0 of the CellCleanroom code and compact benchmark release, including genealogy records, grouped split manifests, evaluation summaries, final figures and machine-readable supplementary tables.",
+  "description": "Version 0.2.0 of the CellCleanroom code. Adds the analyses of the revised manuscript (reanalysis/revision): validation of record matching against documented training inventories, three matched cohorts with four pretrained encoders, the factorial experiment of the expression baseline, input truncation, batch integration, perturbation prediction and reference experiments, with figure and table build scripts. Version 0.1.0 content (genealogy records, grouped split manifests, evaluation summaries and the count-input reanalysis) is retained.",
   "creators": [
     {
       "name": "Chi, Hao",
