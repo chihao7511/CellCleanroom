@@ -1,0 +1,25 @@
+{
+ "file": "PROTOCOL.md",
+ "sha256": "110a54a6ae901d08c6c9a856c48752eae0f247711999e09075b012c8b41c1ede",
+ "recorded_utc": "2026-11-29T12:43:21.558536+00:00",
+ "post_hoc": true,
+ "statement": "Recorded before any classifier fit of workstream E1b on study data. PROTOCOL.md is not edited after this record; changes go to AMENDMENTS.md.",
+ "e2_reference_manifest_sha256": "20239ea28bd3008c0f22ef3bc09cf1bcaaaf9f815928a6d7daf37004265cc085",
+ "e1_pins": {
+  "e1_common.py": "5f3fff9514533a69fb526a91b849096cf8399fc9fe8a8388fa56aa9a31054cc6",
+  "e1_scoring.py": "41d7981dbc7e0a08cb0f06d4932e5864de6e6f58680d8a0d7110c45bdca4f014",
+  "e1_score.py": "3f3c12412a778c3b84000287417e9a726166b3b2eec7abb4445e555526316831"
+ },
+ "e1_inputs_manifest_sha256": "fc0b8f34324845fc6c64d2a010750c25b4df0e7fbb07acba7243f02125f0ea94",
+ "code_sha256_at_freeze": {
+  "02_synthetic_test.py": "07e093ca112aa1eeb335b77aae37fe7b4f894ee44d361f24f80b2ff6dac786a2",
+  "e1b_common.py": "81d70f71510721eb5c50b238ba076e5b6e00aeb71399403e4ecb9a98f1808c02",
+  "e1b_driver.py": "7c5cdfbbd1d1b99f33b6817b092370644b23c9a0335144f1a8edeb46669516bc",
+  "e1b_finalize.py": "3a698270bdf668d4f90fa731973c2eb5045098b35867efeb2ec8154f2a11eed7",
+  "e1b_gate.py": "57b2e5ae7b268bd9be49a93834e80bc297ef36853dadfe465c33f1510dc21a97",
+  "e1b_replay_check.py": "8c4dd2201474a0a3081d4bbb83d9102d26c603ab5142d7767ad109d2928dd46b",
+  "e1b_score.py": "4ef9d79eef97d4d6bf2b3d6000d4e5c3202f556f0d863ec0eceea243daa99370",
+  "e1b_task.py": "6e5e26cfcbf21e74e260ba0b5aecc16eb692a338fa5a905dc985d9821ad9deda"
+ },
+ "study_data_units_existing_at_freeze": 0
+}

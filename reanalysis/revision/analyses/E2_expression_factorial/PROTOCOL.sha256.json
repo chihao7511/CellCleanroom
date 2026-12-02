@@ -1,0 +1,32 @@
+{
+  "file": "PROTOCOL.md",
+  "sha256": "ba5a6347fc1b5ce226bc9c4396479199d297e7e9c83bcafdd77a0b5e350779d9",
+  "recorded_utc": "2026-11-29T08:35:56.417586+00:00",
+  "bytes": 23495,
+  "state_at_recording": {
+    "e2_classifier_fits_on_study_data": 0,
+    "e2_predictions_or_scores_on_study_data": 0,
+    "study_count_values_read_by_e2": 0,
+    "coverage_or_retention_shares_computed_by_e2": 0,
+    "encoder_forward_passes": 0,
+    "done_before": "read-only inspection of stored code/receipts/tables; synthetic timing pilots; synthetic self-test (cache/selftest_01); input file hashes"
+  },
+  "code_sha256_at_recording": {
+    "00_timing_synthetic.py": "88f79fbc4c6d415382ad83b00eaed62c0902759b83867d7a2441dc51a2a6660a",
+    "00b_timing_threads_synthetic.py": "22b214d2edd617e4db82b85dc6b8b8890dd921809a4381826885a398d6987caa",
+    "00c_timing_gradient_synthetic.py": "280a20ff999b2a98d0ac57bc842c7492e5e1f18077e9d7dd8f4869392ef2549e",
+    "analyze.py": "98e66950b00f24a5ea1cfdbe4b61470decae1bfcec93a2127bc25b9601d4902f",
+    "cov_geneformer.py": "2407b0c9ac1020b798c25e5c1b69b1aecadff2b3173c3d41e5511da1ad0d13d2",
+    "cov_masks.py": "6fff3ce28fb28d3ea1f191a6c412927dfed8112ea1f71943e3a2831542f8b783",
+    "cov_scgpt.py": "7671e9c92f1026b735f138f53d115b616ddca047d86346f8e44f1044e6c63170",
+    "cov_uce.py": "6ee22e57898112012b5884f48fa3dfb42c9be7610a734b32ffc2e7f7541445b0",
+    "driver.py": "46ac52818623b13aabb5e7f4ab97a08db2a70c780f8184153d7d95a9146661c3",
+    "e2common.py": "c2d8d501b49ad928dffa8852231480f8f4652b9d78649737988c246a7d81f69b",
+    "e2stats.py": "eabf0985fce4c9eff592e04cd1a182070838326cc986fb63bde8546df2fcb5d4",
+    "finalize.py": "a8542654d583c370ed12dfe71ef6873e828572ebee80691c12ea55799743723d",
+    "gate.py": "2c64e77870c2cc6f998851c035670e409885fc07977382f7e95fe51d8db22c80",
+    "launch.sh": "774b8a1895cc2f348cf80f7e089dbe997bfd18f86b2985a789d23ef22d0abad5",
+    "run_unit.py": "f8aadd6bd1b70215e133e4844d84852f18a2645676b557771d344a301f20a0a1",
+    "selftest_make.py": "06933502f2b6d15fe82dc05648e3cd29f97aeb820c474d25205a36fd433dc18a"
+  }
+}

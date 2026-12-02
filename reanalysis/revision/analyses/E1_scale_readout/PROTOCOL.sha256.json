@@ -1,0 +1,20 @@
+{
+ "file": "PROTOCOL.md",
+ "sha256": "3e68e362e428b883a0ae4864e9faac2afd94a906a2b602e160e8d70782f7e49c",
+ "recorded_utc": "2026-11-29T08:23:51.272417+00:00",
+ "statement": "Recorded before any classifier fit on study data in workstream E1. PROTOCOL.md is not edited after this record; changes go to AMENDMENTS.md.",
+ "inputs_manifest_sha256": "fc0b8f34324845fc6c64d2a010750c25b4df0e7fbb07acba7243f02125f0ea94",
+ "code_sha256_at_freeze": {
+  "00_timing_synthetic.py": "fa822e29ef86739bacf14b1da9afb0877af81cc46bdcdc3e92d7b9c2d4950eab",
+  "01_inputs_manifest.py": "f47221c7f0d8bf64c0cb90e76e31382ee6b1344648e40968304144b4c6f9f4c9",
+  "02_synthetic_test.py": "96b7392f715d54b6f5cbbcc86e835c92623a653a4650d1c23df1b2126ba008f1",
+  "e1_common.py": "5f3fff9514533a69fb526a91b849096cf8399fc9fe8a8388fa56aa9a31054cc6",
+  "e1_driver.py": "0c01c9462840968ac32785325a750581ab8ef342b8b1beaef86fce4cf5542ac8",
+  "e1_finalize.py": "3f8723d983ad933dd72a3ff7e3e269bbe322bc2159eaad81404161365d11693f",
+  "e1_gate.py": "549808db7c2629e18d75803250c5e8acde9d036a9dfdf3d275ff09b926410ed2",
+  "e1_score.py": "3f3c12412a778c3b84000287417e9a726166b3b2eec7abb4445e555526316831",
+  "e1_scoring.py": "41d7981dbc7e0a08cb0f06d4932e5864de6e6f58680d8a0d7110c45bdca4f014",
+  "e1_task.py": "e4935e4ff03a3bb06cd9d6af48078723aaf56ebdc0d942c727f56f7b07b2b780"
+ },
+ "real_data_units_existing_at_freeze": 0
+}

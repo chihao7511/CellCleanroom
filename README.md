@@ -5,6 +5,10 @@ and reference-sensitive comparisons in single-cell foundation-model benchmarks.
 It separates source linkage, held-out prediction performance, and the
 definition of a relative effect.
 
+## Revision Analyses (2026)
+
+The analyses added for the revised manuscript (validation of record matching against documented training inventories, three matched cohorts with four pretrained encoders, the factorial experiment of the expression baseline, input truncation, batch integration, perturbation prediction and the reference experiments) are in [`reanalysis/revision`](reanalysis/revision). Its README maps every folder to the section, figure and table of the article.
+
 ## Current Count-Input Reanalysis
 
 The current manuscript is **Study provenance and evaluation sensitivity in

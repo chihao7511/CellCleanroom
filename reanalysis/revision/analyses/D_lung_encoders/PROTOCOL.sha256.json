@@ -1,0 +1,13 @@
+{
+  "file": "PROTOCOL.md",
+  "sha256": "3a27522147a9e2d30e9d7bafd052bb674c9f5f2cadec562d11aeba2014549f58",
+  "recorded_utc": "2026-11-25T23:34:08.603241+00:00",
+  "bytes": 11658,
+  "state_at_recording": {
+    "lung_encoder_forward_passes": 0,
+    "lung_classifier_fits": 0,
+    "lung_predictions_seen": 0,
+    "lung_expression_values_read": 0,
+    "metadata_read": "obs/var/uns of HLCA core only"
+  }
+}

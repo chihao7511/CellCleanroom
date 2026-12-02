@@ -1,0 +1,31 @@
+{
+  "file": "PROTOCOL.md",
+  "sha256": "448ff308abe360c73b64a511167b950e7cd4d2282ea352c7d711e1757c83953b",
+  "recorded_utc": "2026-11-30T03:15:50.774071+00:00",
+  "bytes": 15395,
+  "post_hoc": true,
+  "state_at_recording": {
+    "e3_classifier_fits_on_study_data": 0,
+    "e3_predictions_or_scores_on_study_data": 0,
+    "per_cell_input_gene_sets_regenerated": 0,
+    "encoder_forward_passes": 0,
+    "done_before": "reading of E1/E1b/E2 code, receipts and tables; results/E2_REFERENCE.json (hashing only); synthetic plumbing test (cache/selftest_01)"
+  },
+  "e2_reference_sha256": "387e8d7f492638e941485dbcec636989e1c76edce6f43cd0e15bd2b1e88588b9",
+  "code_sha256_at_recording": {
+    "e3_analyze.py": "37d5bdb4c75b202d2b0194c0e062de8193380c1c27996c9efd8ff40282603a80",
+    "e3_driver.py": "3114cb359a606b37c878f94a57ab57af00ed122f4947023a71bcd6e8ec476093",
+    "e3_finalize.py": "49c4d6a7b5c86c3b9e1b48bffeb422dfa94ff9fd919f5d99c4dbb7d2e2f615fd",
+    "e3_gate.py": "a3457eb5a3c5fc9c765ca50cbf032ff2a0c0e746f60c3c3fa5a4c5406539e8b2",
+    "e3_masklib.py": "c9227e162e243e5e18ec4edc04632029ed21c634c77afd2de2c82ce359c7c7aa",
+    "e3_reference.py": "0b93c5d4eedfa1d0cfd430dc56cfeb3aef72cc029889f41f56e5ef5809d8b1b1",
+    "e3_task.py": "ea8e16d79051b6e3c271cf3e1fe354d162e94249ee14bf50cd6354f15145a997",
+    "e3common.py": "613d84507dbd3e82bf898bbe98311beafbbfdfb8dc3d3ae29258f4b977108d59",
+    "e3stats.py": "857e4437916d86e819be842ef920ccdf7fafa66f3ff51612d325dab512a3e067",
+    "launch.sh": "c4fb31ef5da64df0bce5f3404bbbbbcb83e32791ff165e17214da814fc066b96",
+    "mask_geneformer.py": "cdad2514c7bb2607fef09eb258b4f5e9a33b8b22725182f570a94ae03ed165fa",
+    "mask_scgpt.py": "3b906297fcf896123f204c4f48050ca052743d6e149b3bf826089658976095a4",
+    "mask_uce.py": "8526a8c16b74af45b88806ddf807823031d249c76e84bffce2b43bc382ec14e4",
+    "selftest_make.py": "8effd53f9ed55bb38de84142f388cc7496003079292e6c7927fa063a51efadae"
+  }
+}

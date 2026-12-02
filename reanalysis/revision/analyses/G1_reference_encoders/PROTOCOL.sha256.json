@@ -1,0 +1,42 @@
+{
+ "file": "PROTOCOL.md",
+ "sha256": "aa9f8d6bb86d1c075d3ae4a2e498bd52a60387481346a1c05308556c1de81a09",
+ "recorded_utc": "2026-11-30T03:26:31.149963+00:00",
+ "bytes": 17478,
+ "host": "Arashi",
+ "state_at_recording": {
+  "reference_encoder_forward_passes": 0,
+  "gate_encoder_forward_passes": 0,
+  "classifier_fits_on_study_data": 0,
+  "predictions_for_query_cells": 0,
+  "query_level_scores_seen": 0,
+  "read_before_recording": "metadata, identifiers, gene axes, raw count values (00_explore_inputs.py, 01_build_inputs.py); synthetic self-tests of fit, scoring and replay code",
+  "known_from_other_workstreams": "B2 expression-only results on its 89,004-cell query; D within-cohort results"
+ },
+ "scripts_sha256": {
+  "00_explore_inputs.py": "a7e5a2fa9ea37b3f97804bf225a0a86b47b01624e060248ae5eca5e4aa88e68e",
+  "00_freeze.py": "7c96ca5c05a57606479a1ba6a80a673a91b35ba6befdd7f0551e84585fc36595",
+  "01_build_inputs.py": "d4ddd79271491e1232ceae4d3d76cd2899c4987d211d11d631fefad547380c03",
+  "02_gate_compare.py": "895205be4b2d91bf9a6cce3591f4163eed73357348278746c265df85df5f20dd",
+  "03_gate_b2.py": "c824eb0f3689e4cf86cc59cfb5b3c9e582db19b1dde04c5bbd88c2919441de52",
+  "05_score.py": "14ba813e346fac7ea53ac5d186fd58fba004a0ee8e7c40a8b71f0175b6ad26fe",
+  "06_replay_check.py": "73da0af30a2367053dfce39672b548bcb7d0eedc5d227444fd4de245babb0247",
+  "adapters.py": "c1d85150c59ca73b01922ae0dd7628be1e265fcaaef1f29cb3794a4cccc4604c",
+  "batch_store.py": "a5bdf4681972d6b7d9fdb761b5284a5caa1cd093013dfe565a5ee34115f6ea08",
+  "common.py": "6080712996b12665aad772ca4db6348f43a70240f098e2d29b5c5d4e6127d802",
+  "g1_common.py": "bce13cc036745cf89b6caead3c3c02269b05f87b5968ab7ba71d0689ba39087c",
+  "g1_fit.py": "eeceb86150783c7d5c71252c9e8bd2efee0ec3b07109a5e85722ba990c68fa95",
+  "launch_analysis.sh": "a2289226b3f90f13f46cae1f351f152bd3ece29888e6f3d75c1030d4437ebed5",
+  "launch_encoders.sh": "93740e6d28bd16cf01e496641a49ddc6aa389841ddcd5f1d45e18507d923b41b",
+  "pipeline_analysis.py": "ac5bc618fecda6ad88a81bbc2f0da466de09096c2995990fa6af8ef69498e662",
+  "pipeline_encoders.py": "1f47b31791091910e901a3acebcb6d08258da84e13d275c379fc9530a6f8ffac",
+  "run_encoder_d.py": "35be7f5855ef57f31104ac6048335e43a5bd8fceea05e8979ec1cdd65e60bfe4",
+  "status.py": "9afb45d60e17825b00c6269269405d86186ef5d7bd9aa21a40d89ac9897ceb3f"
+ },
+ "inputs_materialized_sha256": "b2cd64291f2f5d99a6c72f939a196263dea7c965783996e50bc6974a97140fe2",
+ "selftests": {
+  "selftest_fit.log": "508ec835135bcda4f5d3d919ec0bb6d13a797e3f680d3be3f23726db4ca0e1f4",
+  "selftest_score.log": "f8b96090290fe32df2a833701245b45056af2fd52c5dde44e53c80efc9259288",
+  "selftest_replay.log": "194fbe9081aa5ab918af4db6b42f7192ebfac559deb01db12525525c30b56854"
+ }
+}
